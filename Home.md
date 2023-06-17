@@ -5,6 +5,8 @@ chmod 666 siteTestUrl.txt
 chown nginx:nginx siteTestUrl.txt
 ```
 
+***
+
 
 当设置了登陆脚本后，如果日志文件出现如下类似报错：
 ```
