@@ -8,7 +8,7 @@ chown nginx:nginx siteTestUrl.txt
 ```
 
 ***
-### 浏览器中php调用vps中的python脚本进行读取和写入权限设置
+### 浏览器php调用vps中的python脚本进行读取和写入
 
 在 Linux 文件系统中，对于目录来说，执行权限是必需的。这是因为执行权限控制着对目录的访问能力，而不仅仅是目录中的文件本身。
 
