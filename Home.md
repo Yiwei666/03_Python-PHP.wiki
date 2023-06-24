@@ -7,4 +7,4 @@ Welcome to the 03_Python-PHP wiki!
 
 
 - **wiki超链接**  
-1. [github管理，markdown语法及](https://github.com/aweill/note/wiki)
+1. [github管理，markdown语法及chatgpt prompt](https://github.com/aweill/note/wiki)
