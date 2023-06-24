@@ -7,4 +7,4 @@ Welcome to the 03_Python-PHP wiki!
 
 
 - **wiki超链接**  
-1. [高清视频下载以及php环境配置](https://github.com/Yiwei666/03_Python-PHP/wiki)
+1. [github管理，markdown语法及](https://github.com/aweill/note/wiki)
