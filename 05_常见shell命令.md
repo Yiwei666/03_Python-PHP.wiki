@@ -24,6 +24,21 @@ passwd newuser
 curl http://localhost:8000
 ```
 
+将vps本地回环地址8000端口上的应用服务进行反向代理，nginx配置文件新增如下location块
+
+```
+        location / {
+            proxy_pass http://127.0.0.1:8000; # 替换为您Node.js应用的监听地址
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-Proto $scheme;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";
+        }
+
+```
+
 ### 3. 常用命令
 ```
 cat /etc/os-release     # 查看Linux发行版和版本信息
