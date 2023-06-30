@@ -2,8 +2,16 @@
 
 1. 查看目录树及文件名
 
+cmd窗口
 ```
 tree /F
+```
+
+centos系统
+```
+yum update
+yum install tree
+tree
 ```
 
 2. cmd窗口常见快捷键命令
