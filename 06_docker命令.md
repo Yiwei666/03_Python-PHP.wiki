@@ -13,7 +13,7 @@ docker logs -f <container_name>        # 命令用于查看指定 Docker 容器�
 
 docker rm -f <container_name>          # 命令用于强制删除指定的 Docker 容器。
 
-
+docker stop <container_name>           # 命令停止正在运行的容器。
 
 
 
