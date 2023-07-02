@@ -43,7 +43,7 @@ curl http://localhost:8000
 
 ```
 
-### 3. 常用命令
+### 3. Linuxinux常用命令
 ```
 cat /etc/os-release     # 查看Linux发行版和版本信息
 
