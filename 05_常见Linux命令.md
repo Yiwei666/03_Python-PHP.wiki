@@ -55,6 +55,15 @@ free -h                 # 命令用于显示系统内存的使用情况
 
 reboot                  # 重启linux系统
 
+systemctl list-unit-files --type=service --state=enabled    # 查看所有开机自启动的服务
+
+systemctl list-units --type=service --state=running         # 查看已经启动的服务（包括开机自启动的服务）
+
+systemctl is-enabled <service_name>                         # 查看某个具体服务的开机自启动状态： 
+
+systemctl enable <service_name>                             # 设置开机自启动的服务
+
+
 
 
 ```
