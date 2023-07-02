@@ -51,4 +51,10 @@ curl ifconfig.me        # 从命令行中获取当前设备的公共IP地址
 
 ss -tuln                # 列出所有正在监听的 TCP 和 UDP 端口，并显示其对应的应用名称
 
+free -h                 # 命令用于显示系统内存的使用情况
+
+reboot                  # 重启linux系统
+
+
+
 ```
