@@ -43,7 +43,7 @@ curl http://localhost:8000
 
 ```
 
-### 3. Linuxinux常用命令
+### 3. Linux常用命令
 ```
 cat /etc/os-release     # 查看Linux发行版和版本信息
 
@@ -52,6 +52,8 @@ curl ifconfig.me        # 从命令行中获取当前设备的公共IP地址
 ss -tuln                # 列出所有正在监听的 TCP 和 UDP 端口，并显示其对应的应用名称
 
 free -h                 # 命令用于显示系统内存的使用情况
+
+df -h                   # 查看硬盘使用情况
 
 reboot                  # 重启linux系统
 
@@ -62,6 +64,9 @@ systemctl list-units --type=service --state=running         # 查看已经启动
 systemctl is-enabled <service_name>                         # 查看某个具体服务的开机自启动状态： 
 
 systemctl enable <service_name>                             # 设置开机自启动的服务
+
+
+
 
 
 
