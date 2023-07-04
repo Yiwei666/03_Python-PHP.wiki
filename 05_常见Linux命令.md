@@ -1,5 +1,5 @@
 ### 1. 要在 CentOS 系统中添加新的普通用户并设置密码
-
+---
 使用 root 用户登录或以具有 root 权限的用户身份登录。
 
 - 执行以下命令添加新的普通用户，将 "newuser" 替换为您要创建的用户名：
@@ -24,6 +24,7 @@ su - <username>
 ```
 
 ### 2. 查看vps 8000端口服务
+---
 ```
 curl http://localhost:8000
 ```
@@ -44,6 +45,7 @@ curl http://localhost:8000
 ```
 
 ### 3. Linux常用命令
+---
 ```
 cat /etc/os-release     # 查看Linux发行版和版本信息
 
