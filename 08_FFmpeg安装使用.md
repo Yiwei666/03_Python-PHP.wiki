@@ -83,6 +83,8 @@ ffmpeg -i input.mp4 -c:v copy -c:a copy output.mp4
 Bash脚本来将当前目录下的所有FLV格式视频文件转换为MP4格式：
 
 ```
+#!/bin/bash
+
 for file in *.flv; do
     if [ -f "$file" ]; then
         filename="${file%.*}"
@@ -90,6 +92,7 @@ for file in *.flv; do
         ffmpeg -i "$file" -c:v libx264 -c:a aac "$output"
     fi
 done
+
 ```
 
 1. 将上述脚本保存为一个名为convert_videos.sh的文件，并确保脚本具有可执行权限（使用chmod +x convert_videos.sh命令赋予执行权限）。然后，打开终端，进入包含该脚本的目录，并执行./convert_videos.sh来运行脚本。
