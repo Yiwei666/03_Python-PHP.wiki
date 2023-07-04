@@ -76,3 +76,26 @@ ffmpeg -i input.mp4 -c:v copy -c:a copy output.mp4
 转换完成后，你可以在同一目录下找到生成的标准MP4文件。
 
 3. 这里的命令中使用了-c:v copy和-c:a copy选项，它们指示FFmpeg直接拷贝视频和音频流，而不进行重新编码。这样可以快速地将视频转换为标准MP4格式，而不会改变原始视频和音频的编码方式和质量。
+
+### 4. FLV批量转换bash脚本
+---
+
+Bash脚本来将当前目录下的所有FLV格式视频文件转换为MP4格式：
+
+```
+for file in *.flv; do
+    if [ -f "$file" ]; then
+        filename="${file%.*}"
+        output="${filename}.mp4"
+        ffmpeg -i "$file" -c:v libx264 -c:a aac "$output"
+    fi
+done
+```
+
+1. 将上述脚本保存为一个名为convert_videos.sh的文件，并确保脚本具有可执行权限（使用chmod +x convert_videos.sh命令赋予执行权限）。然后，打开终端，进入包含该脚本的目录，并执行./convert_videos.sh来运行脚本。
+
+2. 该脚本使用for循环遍历当前目录下的所有FLV文件。对于每个FLV文件，它提取文件名（不包括扩展名），然后将其作为输出MP4文件的文件名。接下来，它使用FFmpeg将FLV文件转换为MP4文件，使用libx264作为视频编码器，使用AAC作为音频编码器。
+
+3. 转换后的MP4文件将与原始FLV文件位于相同的目录下，并具有相同的文件名，只是扩展名改为了.mp4。
+
+4. 请注意，这个脚本假设FFmpeg已经正确安装并在系统的$PATH路径中。如果你的FFmpeg安装位置不在默认路径中，你可能需要修改脚本中的ffmpeg命令为完整的FFmpeg可执行文件路径。
