@@ -16,7 +16,8 @@
 
 
 - [fhs-install-v2ray](https://github.com/v2fly/fhs-install-v2ray)    
-Bash script for installing V2Ray in operating systems such as Debian / CentOS / Fedora / openSUSE that support systemd
+
+用于在支持systemd的操作系统（如Debian / CentOS / Fedora / openSUSE）中安装V2Ray的Bash脚本。
 
 
 
