@@ -162,3 +162,38 @@ echo "链接构建完成并保存到 $output_file"
 ```
 脚本将在当前目录下生成名为output.txt的文本文件，并将下载链接追加到该文件中。请确保将脚本和视频文件放在同一目录下，并运行该脚本以生成链接文件。
 
+### 6. MP4视频批量下载
+---
+以下是基于output.txt中的下载链接使用curl命令下载视频的示例脚本：
+
+```
+#!/bin/bash
+
+# 保存链接的文本文件路径
+link_file="./output.txt"
+
+# 下载视频的目标目录
+download_directory="./"
+
+# 读取链接文件中的每一行
+while IFS= read -r download_link; do
+    # 提取文件名
+    filename=$(basename "$download_link")
+    
+    # 使用curl命令下载视频文件
+    curl -O "$download_link"
+    
+    # 移动文件到目标目录
+    mv "$filename" "$download_directory"
+    
+    echo "已下载视频文件: $filename"
+done < "$link_file"
+
+echo "视频下载完成"
+
+```
+
+1. 请将脚本中的./output.txt替换为实际的output.txt文件路径。将./替换为您希望将视频下载到的目标目录路径。
+
+2. 脚本将读取output.txt文件中的每个下载链接，并使用curl命令下载视频文件。然后，脚本将使用mv命令将下载的视频文件移动到目标目录。每次下载完成后，脚本会输出已下载的视频文件名。最后，当所有视频都下载完成后，脚本将输出"视频下载完成"。确保在运行该脚本时，您具有适当的写入权限，并且output.txt中的链接有效。
+
