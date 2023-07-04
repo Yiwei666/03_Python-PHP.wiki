@@ -128,3 +128,37 @@ ps -ef | grep convert_videos.sh           # 命令用于列出正在运行的进
 3. 转换后的MP4文件将与原始FLV文件位于相同的目录下，并具有相同的文件名，只是扩展名改为了.mp4。
 
 4. 请注意，这个脚本假设FFmpeg已经正确安装并在系统的$PATH路径中。如果你的FFmpeg安装位置不在默认路径中，你可能需要修改脚本中的ffmpeg命令为完整的FFmpeg可执行文件路径。
+
+### 5. 将视频文件名转换成下载链接
+---
+运行一个bash脚本来构建MP4视频文件的下载链接并将其保存到一个文本文件中，您可以尝试以下脚本：
+
+```
+#!/bin/bash
+
+# 视频目录路径
+video_directory="./"
+
+# 保存链接的文本文件路径
+output_file="./output.txt"
+
+# 清空输出文件
+> "$output_file"
+
+# 遍历视频目录下的所有mp4文件
+for file in "$video_directory"/*.mp4; do
+    # 提取文件名
+    filename=$(basename "$file")
+    
+    # 构建下载链接
+    download_link="https://domain.com/01_TOEFL/01_flv_test/$filename"
+    
+    # 将链接追加到输出文件
+    echo "$download_link" >> "$output_file"
+done
+
+echo "链接构建完成并保存到 $output_file"
+
+```
+
+
