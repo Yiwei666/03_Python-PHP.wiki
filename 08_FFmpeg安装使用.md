@@ -97,6 +97,16 @@ done
 
 1. 将上述脚本保存为一个名为convert_videos.sh的文件，并确保脚本具有可执行权限（使用chmod +x convert_videos.sh命令赋予执行权限）。然后，打开终端，进入包含该脚本的目录，并执行./convert_videos.sh来运行脚本。
 
+```
+./convert_videos.sh                       # 终端中运行脚本
+
+nohup ./convert_videos.sh &               # 后台运行bash脚本
+
+tail -f nohup.out                         # 实时查看脚本输出
+
+ps -ef | grep convert_videos.sh           # 命令用于列出正在运行的进程，并通过过滤器 grep 来查找包含指定名称的进程。
+```
+
 2. 该脚本使用for循环遍历当前目录下的所有FLV文件。对于每个FLV文件，它提取文件名（不包括扩展名），然后将其作为输出MP4文件的文件名。接下来，它使用FFmpeg将FLV文件转换为MP4文件，使用libx264作为视频编码器，使用AAC作为音频编码器。
 
 3. 转换后的MP4文件将与原始FLV文件位于相同的目录下，并具有相同的文件名，只是扩展名改为了.mp4。
