@@ -7,4 +7,5 @@ https://github.com/Yiwei666?tab=repositories
 [https://github.com/Yiwei666/04_-configure-file](https://github.com/Yiwei666/04_-configure-file)      
 https://github.com/Yiwei666/07_nodejs    
 https://github.com/Yiwei666/06_java   
-https://github.com/Yiwei666/09_golang     
+https://github.com/Yiwei666/09_golang   
+https://github.com/Yiwei666/10_private_code      
