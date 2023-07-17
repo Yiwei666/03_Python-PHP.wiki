@@ -69,6 +69,11 @@ systemctl enable <service_name>                             # 设置开机自启
 
 ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime     # ubuntu系统中将时间设置为中国时间
 
+touch filename.txt                                          # 使用touch命令创建一个空白文本文件
+
+vi filename.txt                                             # 使用Vi编辑器
+
+nano filename.txt                                           # 使用Nano编辑器
 
 
 
