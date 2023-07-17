@@ -67,7 +67,7 @@ systemctl is-enabled <service_name>                         # 查看某个具体
 
 systemctl enable <service_name>                             # 设置开机自启动的服务
 
-
+ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime     # ubuntu系统中将时间设置为中国时间
 
 
 
