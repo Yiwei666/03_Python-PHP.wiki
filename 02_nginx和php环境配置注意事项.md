@@ -27,9 +27,9 @@ chown nginx:nginx siteTestUrl.txt
 
 
 
-
 ### 3. php会话设置   
 ***
+
 当设置了登陆脚本后，如果日志文件出现如下类似报错：
 ```
 PHP message: PHP Warning:  session_start(): Failed to read session data: files (path: /var/lib/php/session)
@@ -37,4 +37,20 @@ PHP message: PHP Warning:  session_start(): Failed to read session data: files (
 可进行如下设置
 ```
 sudo chown -R nginx:nginx /var/lib/php/session
+```
+
+### 4. ubuntu安装PHP
+---
+
+参考：https://github.com/Yiwei666/04_-configure-file
+
+ubuntu系统中php的安装，
+
+```
+apt update
+ 
+apt install php-fpm php-mysqlnd php-gd php-mbstring
+ 
+systemctl enable php7.4-fpm
+
 ```
