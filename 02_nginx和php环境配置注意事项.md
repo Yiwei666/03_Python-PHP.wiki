@@ -1,15 +1,16 @@
 Welcome to the 03_Python-PHP wiki!
 
 ### 1. php读写权限设置   
+***
 要将 siteTestUrl.txt 文件的权限设置为 rw-rw-rw-，并将所有者设置为 nginx 用户，可以使用以下命令：
 ```
 chmod 666 siteTestUrl.txt
 chown nginx:nginx siteTestUrl.txt
 ```
 
-***
-### 2. 浏览器php调用vps中的python脚本进行读取和写入
 
+### 2. 浏览器php调用vps中的python脚本进行读取和写入
+***
 在 Linux 文件系统中，对于目录来说，执行权限是必需的。这是因为执行权限控制着对目录的访问能力，而不仅仅是目录中的文件本身。
 
 执行权限（Execute）对目录的作用如下：
@@ -25,9 +26,10 @@ chown nginx:nginx siteTestUrl.txt
 请注意，对于文件本身而言，执行权限没有实际意义，因此在设置文件权限时，执行权限可以忽略。但对于涉及到目录的访问和操作，执行权限是必需的。
 
 
-***
+
 
 ### 3. php会话设置   
+***
 当设置了登陆脚本后，如果日志文件出现如下类似报错：
 ```
 PHP message: PHP Warning:  session_start(): Failed to read session data: files (path: /var/lib/php/session)
