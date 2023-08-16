@@ -1,9 +1,9 @@
 ### 重要文章
 ---
-1. [07_Github项目收集](https://github.com/Yiwei666/03_Python-PHP/wiki/07_Github%E9%A1%B9%E7%9B%AE%E6%94%B6%E9%9B%86)
-1. [04_cmd命令行及快捷键](https://github.com/Yiwei666/03_Python-PHP/wiki/04_cmd%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%8A%E5%BF%AB%E6%8D%B7%E9%94%AE#1-%E6%9F%A5%E7%9C%8B%E7%9B%AE%E5%BD%95%E6%A0%91%E5%8F%8A%E6%96%87%E4%BB%B6%E5%90%8D)
-1. [04_计算化学公社博客收藏](https://github.com/Yiwei666/01_python_script/wiki/04_%E8%AE%A1%E7%AE%97%E5%8C%96%E5%AD%A6%E5%85%AC%E7%A4%BE%E5%8D%9A%E5%AE%A2%E6%94%B6%E8%97%8F)
-1. [5_博客站点收集](https://github.com/aweill/note/wiki/5_%E5%8D%9A%E5%AE%A2%E7%AB%99%E7%82%B9%E6%94%B6%E9%9B%86)
+1. [Github项目收集](https://github.com/Yiwei666/03_Python-PHP/wiki/07_Github%E9%A1%B9%E7%9B%AE%E6%94%B6%E9%9B%86)
+1. [cmd命令行及快捷键](https://github.com/Yiwei666/03_Python-PHP/wiki/04_cmd%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%8A%E5%BF%AB%E6%8D%B7%E9%94%AE#1-%E6%9F%A5%E7%9C%8B%E7%9B%AE%E5%BD%95%E6%A0%91%E5%8F%8A%E6%96%87%E4%BB%B6%E5%90%8D)
+1. [计算化学公社博客收藏](https://github.com/Yiwei666/01_python_script/wiki/04_%E8%AE%A1%E7%AE%97%E5%8C%96%E5%AD%A6%E5%85%AC%E7%A4%BE%E5%8D%9A%E5%AE%A2%E6%94%B6%E8%97%8F)
+1. [博客站点收集](https://github.com/aweill/note/wiki/5_%E5%8D%9A%E5%AE%A2%E7%AB%99%E7%82%B9%E6%94%B6%E9%9B%86)
 1. [税务与线上运营](https://github.com/aweill/note/wiki/7.-%E7%A8%8E%E5%8A%A1%E4%B8%8E%E7%BA%BF%E4%B8%8A%E8%BF%90%E8%90%A5)
 1. [个人博客](https://github.com/Yiwei666/12_blog)
 
