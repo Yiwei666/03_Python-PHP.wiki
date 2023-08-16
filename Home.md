@@ -5,6 +5,7 @@
 1. [04_计算化学公社博客收藏](https://github.com/Yiwei666/01_python_script/wiki/04_%E8%AE%A1%E7%AE%97%E5%8C%96%E5%AD%A6%E5%85%AC%E7%A4%BE%E5%8D%9A%E5%AE%A2%E6%94%B6%E8%97%8F)
 1. [5_博客站点收集](https://github.com/aweill/note/wiki/5_%E5%8D%9A%E5%AE%A2%E7%AB%99%E7%82%B9%E6%94%B6%E9%9B%86)
 1. [税务与线上运营](https://github.com/aweill/note/wiki/7.-%E7%A8%8E%E5%8A%A1%E4%B8%8E%E7%BA%BF%E4%B8%8A%E8%BF%90%E8%90%A5)
+1. [个人博客](https://github.com/Yiwei666/12_blog)
 
 
 
