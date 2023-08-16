@@ -85,7 +85,7 @@ nano filename.txt                                           # 使用Nano编辑�
 ```
 netstat -tuln
 ```
-结果
+输出示例
 ```
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address           Foreign Address         State      
@@ -110,7 +110,7 @@ udp        0      0 127.0.0.53:53           0.0.0.0:*
 ```
 ss -tuln
 ```
-结果
+输出示例
 ```
 Netid            State             Recv-Q            Send-Q                        Local Address:Port                          Peer Address:Port            Process            
 udp              UNCONN            0                 0                                127.0.0.54:53                                 0.0.0.0:*                                  
@@ -134,7 +134,7 @@ tcp              LISTEN            0                 511                        
 ```
 lsof -i :3000
 ```
-结果
+输出示例
 ```
 COMMAND       PID USER   FD   TYPE   DEVICE SIZE/OFF NODE NAME
 node\x20/ 1147634 root   20u  IPv6  7456983      0t0  TCP *:3000 (LISTEN)
@@ -145,7 +145,7 @@ node\x20/ 1147634 root   20u  IPv6  7456983      0t0  TCP *:3000 (LISTEN)
 ```
 nmap localhost
 ```
-结果
+输出示例
 ```
 Starting Nmap 7.92 ( https://nmap.org ) at 2023-08-16 16:36 CST
 Nmap scan report for localhost (127.0.0.1)
