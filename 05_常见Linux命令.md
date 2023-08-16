@@ -44,34 +44,6 @@ curl http://localhost:8000
 
 ```
 
-- netstat命令：要显示所有正在侦听的端口及其相关的进程
-
-```
-netstat -tuln
-```
-
-- ss命令：要显示正在侦听的套接字
-
-```
-ss -tuln
-```
-
-- lsof命令：要列出使用特定端口（例如端口3000）的进程
-
-```
-lsof -i :3000
-```
-
-- nmap命令：要扫描本地主机上的开放端口
-
-```
-nmap localhost
-```
-
-请记住，您可能需要管理员权限（例如，sudo）来查看所有信息，因为一些进程可能归不同的用户所有。
-
-
-
 ### 3. Linux常用命令
 ---
 ```
@@ -104,6 +76,92 @@ vi filename.txt                                             # 使用Vi编辑器
 nano filename.txt                                           # 使用Nano编辑器
 
 
+```
 
+### 4. 端口和服务查看
+
+- netstat命令：要显示所有正在侦听的端口及其相关的进程
 
 ```
+netstat -tuln
+```
+结果
+```
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 127.0.0.1:40000         0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:6010          0.0.0.0:*               LISTEN     
+tcp        0      0 127.0.0.1:10087         0.0.0.0:*               LISTEN     
+tcp6       0      0 ::1:6010                :::*                    LISTEN     
+tcp6       0      0 :::80                   :::*                    LISTEN     
+tcp6       0      0 :::22                   :::*                    LISTEN     
+tcp6       0      0 :::2000                 :::*                    LISTEN     
+tcp6       0      0 :::3000                 :::*                    LISTEN     
+udp        0      0 127.0.0.54:53           0.0.0.0:*                          
+udp        0      0 127.0.0.53:53           0.0.0.0:* 
+```
+
+- ss命令：要显示正在侦听的套接字
+
+```
+ss -tuln
+```
+结果
+```
+Netid            State             Recv-Q            Send-Q                        Local Address:Port                          Peer Address:Port            Process            
+udp              UNCONN            0                 0                                127.0.0.54:53                                 0.0.0.0:*                                  
+udp              UNCONN            0                 0                             127.0.0.53%lo:53                                 0.0.0.0:*                                  
+tcp              LISTEN            0                 1024                              127.0.0.1:40000                              0.0.0.0:*                                  
+tcp              LISTEN            0                 511                                 0.0.0.0:443                                0.0.0.0:*                                  
+tcp              LISTEN            0                 511                                 0.0.0.0:80                                 0.0.0.0:*                                  
+tcp              LISTEN            0                 4096                          127.0.0.53%lo:53                                 0.0.0.0:*                                  
+tcp              LISTEN            0                 4096                             127.0.0.54:53                                 0.0.0.0:*                                  
+tcp              LISTEN            0                 128                               127.0.0.1:6010                               0.0.0.0:*                                  
+tcp              LISTEN            0                 4096                              127.0.0.1:10087                              0.0.0.0:*                                  
+tcp              LISTEN            0                 128                                   [::1]:6010                                  [::]:*                                  
+tcp              LISTEN            0                 511                                    [::]:80                                    [::]:*                                  
+tcp              LISTEN            0                 4096                                      *:22                                       *:*                                  
+tcp              LISTEN            0                 511                                       *:2000                                     *:*                                  
+tcp              LISTEN            0                 511                                       *:3000                                     *:* 
+```
+
+- lsof命令：要列出使用特定端口（例如端口3000）的进程
+
+```
+lsof -i :3000
+```
+结果
+```
+COMMAND       PID USER   FD   TYPE   DEVICE SIZE/OFF NODE NAME
+node\x20/ 1147634 root   20u  IPv6  7456983      0t0  TCP *:3000 (LISTEN)
+```
+
+- nmap命令：要扫描本地主机上的开放端口
+
+```
+nmap localhost
+```
+结果
+```
+Starting Nmap 7.92 ( https://nmap.org ) at 2023-08-16 16:36 CST
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0000030s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+443/tcp  open  https
+2000/tcp open  cisco-sccp
+3000/tcp open  ppp
+
+Nmap done: 1 IP address (1 host up) scanned in 0.08 seconds
+```
+
+请记住，您可能需要管理员权限（例如，sudo）来查看所有信息，因为一些进程可能归不同的用户所有。
+
+
