@@ -6,7 +6,7 @@ Welcome to the 03_Python-PHP wiki!
 
 参考：https://github.com/Yiwei666/04_-configure-file
 
-ubuntu系统中php的安装，
+- ubuntu系统中php的安装，
 
 ```
 apt update
