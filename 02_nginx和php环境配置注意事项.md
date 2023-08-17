@@ -23,7 +23,7 @@ systemctl enable php7.4-fpm
 php -m
 ```
 
-- 查看特定扩展的详细信息，您可以使用以下命令，将 ext_name 替换为您要查看的扩展名称：
+- 查看特定扩展的详细信息，您可以使用以下命令，将 extension_name 替换为您要查看的扩展名称：
 
 ```
 php -i | grep extension_name
