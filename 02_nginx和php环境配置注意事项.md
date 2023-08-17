@@ -1,6 +1,38 @@
 Welcome to the 03_Python-PHP wiki!
 
-### 1. php读写权限设置   
+
+### 1. ubuntu安装PHP
+---
+
+参考：https://github.com/Yiwei666/04_-configure-file
+
+ubuntu系统中php的安装，
+
+```
+apt update
+ 
+apt install php-fpm php-mysqlnd php-gd php-mbstring
+ 
+systemctl enable php7.4-fpm
+
+```
+
+- 查看已安装的 PHP 扩展列表：
+
+```
+php -m
+```
+
+- 查看特定扩展的详细信息，您可以使用以下命令，将 ext_name 替换为您要查看的扩展名称：
+
+```
+php -i | grep extension_name
+
+php -i | grep xml
+
+```
+
+### 2. php读写权限设置   
 ***
 要将 siteTestUrl.txt 文件的权限设置为 rw-rw-rw-，并将所有者设置为 nginx 用户，可以使用以下命令：
 ```
@@ -9,7 +41,9 @@ chown nginx:nginx siteTestUrl.txt
 ```
 
 
-### 2. 浏览器php调用vps中的python脚本进行读取和写入
+
+
+### 3. 浏览器php调用vps中的python脚本进行读取和写入
 ***
 在 Linux 文件系统中，对于目录来说，执行权限是必需的。这是因为执行权限控制着对目录的访问能力，而不仅仅是目录中的文件本身。
 
@@ -27,7 +61,7 @@ chown nginx:nginx siteTestUrl.txt
 
 
 
-### 3. php会话设置   
+### 4. php会话设置   
 ***
 
 当设置了登陆脚本后，如果日志文件出现如下类似报错：
@@ -39,18 +73,3 @@ PHP message: PHP Warning:  session_start(): Failed to read session data: files (
 sudo chown -R nginx:nginx /var/lib/php/session
 ```
 
-### 4. ubuntu安装PHP
----
-
-参考：https://github.com/Yiwei666/04_-configure-file
-
-ubuntu系统中php的安装，
-
-```
-apt update
- 
-apt install php-fpm php-mysqlnd php-gd php-mbstring
- 
-systemctl enable php7.4-fpm
-
-```
