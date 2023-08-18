@@ -50,6 +50,12 @@ curl http://localhost:8000
 curl -I http://example.com
 ```
 
+- 获取 HTML 内容，并将其保存到名为 output.html 的文件中
+
+```
+curl -o  output.html  http://www.example.com
+```
+
 
 ### 3. Linux常用命令
 ---
