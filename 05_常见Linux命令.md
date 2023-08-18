@@ -44,6 +44,13 @@ curl http://localhost:8000
 
 ```
 
+- 获取访问某个网站返回的状态码
+
+```
+curl -I http://example.com
+```
+
+
 ### 3. Linux常用命令
 ---
 ```
@@ -80,7 +87,7 @@ nano filename.txt                                           # 使用Nano编辑�
 
 ### 4. 端口和服务查看
 
-- netstat命令：要显示所有正在侦听的端口及其相关的进程
+- **netstat命令**：要显示所有正在侦听的端口及其相关的进程
 
 ```
 netstat -tuln
@@ -105,7 +112,8 @@ udp        0      0 127.0.0.54:53           0.0.0.0:*
 udp        0      0 127.0.0.53:53           0.0.0.0:* 
 ```
 
-- ss命令：要显示正在侦听的套接字
+
+- **ss命令**：要显示正在侦听的套接字
 
 ```
 ss -tuln
@@ -129,7 +137,8 @@ tcp              LISTEN            0                 511                        
 tcp              LISTEN            0                 511                                       *:3000                                     *:* 
 ```
 
-- lsof命令：要列出使用特定端口（例如端口3000）的进程
+
+- **lsof命令**：要列出使用特定端口（例如端口3000）的进程
 
 ```
 lsof -i :3000
@@ -140,7 +149,8 @@ COMMAND       PID USER   FD   TYPE   DEVICE SIZE/OFF NODE NAME
 node\x20/ 1147634 root   20u  IPv6  7456983      0t0  TCP *:3000 (LISTEN)
 ```
 
-- nmap命令：要扫描本地主机上的开放端口
+
+- **nmap命令**：要扫描本地主机上的开放端口
 
 ```
 nmap localhost
