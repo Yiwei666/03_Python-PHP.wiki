@@ -116,6 +116,10 @@ shutdown -a ：可取消定时关机
 shutdown -r -t 600：表示600秒后自动重启
 
 
+jupyter notebook                            # 使用默认浏览器打开
+jupyter notebook --browser=firefox          # 指定浏览器打开
+
+
 F1帮助
 F2重命名
 F3 在windows中搜索文件
