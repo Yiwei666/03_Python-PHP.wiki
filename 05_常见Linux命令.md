@@ -180,4 +180,33 @@ Nmap done: 1 IP address (1 host up) scanned in 0.08 seconds
 
 请记住，您可能需要管理员权限（例如，sudo）来查看所有信息，因为一些进程可能归不同的用户所有。
 
+### 5. ubuntu系统设置
+---
+
+- **SSH会话超时设置**
+
+默认情况下，SSH 会话可能会在一段时间后自动断开连接以保护安全。你可以通过更改 SSH 配置来延长会话超时时间。
+
+在远程服务器上的 /etc/ssh/sshd_config 文件中，找到以下行并进行修改：
+
+```
+# ClientAliveInterval 0
+# ClientAliveCountMax 3
+```
+
+将这些行解除注释并进行修改，例如：
+
+```
+ClientAliveInterval 60
+ClientAliveCountMax 3
+```
+
+这将在 60 秒内没有活动时发送一个保持活动的消息，并在超过 3 次之后终止连接。
+
+
+
+
+
+
+
 
