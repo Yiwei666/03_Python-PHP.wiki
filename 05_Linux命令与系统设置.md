@@ -201,6 +201,12 @@ ClientAliveInterval 60
 ClientAliveCountMax 3
 ```
 
+重新启动 SSH 服务，使新的配置生效。在终端中执行以下命令：
+
+```
+systemctl restart ssh
+```
+
 这将在 60 秒内没有活动时发送一个保持活动的消息，并在超过 3 次之后终止连接。
 
 
