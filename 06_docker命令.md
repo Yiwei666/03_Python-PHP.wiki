@@ -1,4 +1,15 @@
-### 1. 常用docker命令
+### 1. ubuntu系统安装Docker
+---
+- 安装docker
+
+```
+curl -fsSL get.docker.com -o get-docker.sh&&sh get-docker.sh &&systemctl enable docker&&systemctl start docker
+```
+
+
+
+
+### 2. 常用docker命令
 ---
 
 ```
@@ -20,7 +31,7 @@ docker stop <container_name>           # 命令停止正在运行的容器。
 
 ```
 
-### 2. 删除docker服务流程
+### 3. 删除docker服务流程
 
 在Ubuntu系统中，您可以使用以下步骤来删除特定的Docker服务（容器）：
 
@@ -55,3 +66,6 @@ docker rmi <镜像名称或ID>
 注意：只有在没有其他容器依赖此镜像时，才能成功删除镜像。
 
 请注意，删除容器和镜像是不可逆的操作，请确保您真正想要执行这些操作。在删除容器或镜像之前，最好备份重要数据或配置。
+
+
+
