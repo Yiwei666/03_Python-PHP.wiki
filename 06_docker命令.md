@@ -6,6 +6,18 @@
 curl -fsSL get.docker.com -o get-docker.sh&&sh get-docker.sh &&systemctl enable docker&&systemctl start docker
 ```
 
+- 检查Docker版本
+
+```
+docker --version
+```
+
+- 检查Docker服务状态
+
+```
+systemctl status docker
+```
+
 
 
 
