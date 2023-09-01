@@ -46,6 +46,7 @@ docker stop <container_name>           # 命令停止正在运行的容器。
 ```
 
 ### 3. 删除docker服务流程
+---
 
 在Ubuntu系统中，您可以使用以下步骤来删除特定的Docker服务（容器）：
 
