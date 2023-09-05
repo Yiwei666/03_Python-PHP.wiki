@@ -59,7 +59,9 @@ curl -o  output.html  http://www.example.com
 
 ### 3. Linux常用命令
 ---
-```
+
+```shell
+
 cat /etc/os-release     # 查看Linux发行版和版本信息
 
 curl ifconfig.me        # 从命令行中获取当前设备的公共IP地址
