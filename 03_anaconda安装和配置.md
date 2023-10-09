@@ -10,7 +10,13 @@ anaconda官网：https://www.anaconda.com/download#downloads
 
 注意下载链接会实时更新
 
+2. **按照提示进行安装**
 
+- 进入到anaconda安装包所在的文件夹下面，执行下述命令，然后输入Enter。
+
+```bash
+bash Anaconda3-2023.09-0-Linux-x86_64.sh
+```
 
 
 
