@@ -18,6 +18,35 @@ anaconda官网：https://www.anaconda.com/download#downloads
 bash Anaconda3-2023.09-0-Linux-x86_64.sh
 ```
 
+出现如下提示
+
+```
+Welcome to Anaconda3 2023.09-0
+
+In order to continue the installation process, please review the license
+agreement.
+Please, press ENTER to continue
+>>>
+```
+
+- 继续输入Enter，按空格键阅读许可证，然后输入yes。
+
+```
+Anaconda3 will now be installed into this location:
+/root/anaconda3
+
+  - Press ENTER to confirm the location
+  - Press CTRL-C to abort the installation
+  - Or specify a different location below
+
+[/root/anaconda3] >>>
+```
+
+- 上面提示选择安装路径，默认在/root/anaconda3 路径下安装。输入Enter使用默认路径。然后等待安装（建议不要在root目录下安装，因为某些脚本无法获取该目录的权限）。更改默认安装目录只需要输入其他新的路径即可。
+
+
+
+
 
 
 
