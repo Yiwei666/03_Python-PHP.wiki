@@ -78,11 +78,29 @@ unset __conda_setup
 
 3. **修改环境变量**
 
+编辑 bashrc
+
 ```
 vi ~/.bashrc
 ```
 
+添加如下部分
 
+```
+# 在.bashrc文件底部添加  
+
+# 为了避免与其他服务器用户产生命令冲突, 使用自己自定义的 alias python 替代python 
+alias python='/home/00_software/02_anaconda/install/bin/python'   
+
+#这里写anaconda的安装路径
+export PATH="/home/00_software/02_anaconda/install/bin:$PATH"
+```
+
+更新 bashrc
+
+```
+source ~/.bashrc
+```
 
 
 # 参考资料
