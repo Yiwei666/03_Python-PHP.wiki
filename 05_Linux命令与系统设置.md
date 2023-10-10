@@ -74,6 +74,8 @@ df -h                   # 查看硬盘使用情况
 
 du -h filename          # 要查看文件的大小以MB作为单位，你可以使用以下命令：
 
+du -sh .                # 这将显示当前目录及其所有子目录的大小，以 MB 为单位
+
 reboot                  # 重启linux系统
 
 systemctl list-unit-files --type=service --state=enabled    # 查看所有开机自启动的服务
