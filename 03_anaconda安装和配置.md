@@ -84,7 +84,7 @@ unset __conda_setup
 vi ~/.bashrc
 ```
 
-添加如下部分
+添加如下部分，注意替换为实际的python安装路径
 
 ```
 # 在.bashrc文件底部添加  
@@ -100,6 +100,12 @@ export PATH="/home/00_software/02_anaconda/install/bin:$PATH"
 
 ```
 source ~/.bashrc
+```
+
+查看conda版本
+
+```
+conda --version
 ```
 
 
