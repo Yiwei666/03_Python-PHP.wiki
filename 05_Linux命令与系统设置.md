@@ -76,7 +76,9 @@ du -h filename          # 要查看文件的大小以MB作为单位，你可以�
 
 du -sh .                # 这将显示当前目录及其所有子目录的大小，以 MB 为单位
 
-reboot                  # 重启linux系统
+find /path/to/directory -type f | wc -l                     # 计算特定目录中的文件数量
+
+reboot                                                      # 重启linux系统
 
 systemctl list-unit-files --type=service --state=enabled    # 查看所有开机自启动的服务
 
