@@ -57,6 +57,31 @@ conda config --set auto_activate_base false
 You can undo this by running `conda init --reverse $SHELL`? [yes|no]
 ```
 
+在bashrc中会添加如下初始化部分
+
+```
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/home/00_software/02_anaconda/install/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/home/00_software/02_anaconda/install/etc/profile.d/conda.sh" ]; then
+        . "/home/00_software/02_anaconda/install/etc/profile.d/conda.sh"
+    else
+        export PATH="/home/00_software/02_anaconda/install/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
+```
+
+3. **修改环境变量**
+
+```
+vi ~/.bashrc
+```
+
 
 
 
