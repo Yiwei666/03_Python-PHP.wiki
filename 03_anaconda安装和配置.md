@@ -44,6 +44,19 @@ Anaconda3 will now be installed into this location:
 
 - 上面提示选择安装路径，默认在/root/anaconda3 路径下安装。输入Enter使用默认路径。然后等待安装（建议不要在root目录下安装，因为某些脚本无法获取该目录的权限）。更改默认安装目录只需要输入其他新的路径即可。注意提前在记事本中将新路径编辑好，然后粘贴到终端中。
 
+- 输入yes，初始化conda
+
+```
+Do you wish to update your shell profile to automatically initialize conda?
+This will activate conda on startup and change the command prompt when activated.
+If you'd prefer that conda's base environment not be activated on startup,
+   run the following command when conda is activated:
+
+conda config --set auto_activate_base false
+
+You can undo this by running `conda init --reverse $SHELL`? [yes|no]
+```
+
 
 
 
