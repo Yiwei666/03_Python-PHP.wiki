@@ -57,7 +57,7 @@ conda config --set auto_activate_base false
 You can undo this by running `conda init --reverse $SHELL`? [yes|no]
 ```
 
-在bashrc中会添加如下初始化部分
+在bashrc中会自动添加如下初始化部分
 
 ```
 # >>> conda initialize >>>
