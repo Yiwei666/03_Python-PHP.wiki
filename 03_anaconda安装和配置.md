@@ -8,7 +8,7 @@ curl -O https://repo.anaconda.com/archive/Anaconda3-2023.09-0-Linux-x86_64.sh
 
 anaconda官网：https://www.anaconda.com/download#downloads 
 
-注意下载链接会实时更新
+注意下载链接会实时更新，如果系统内存比较小的话，建议安装[Miniconda](https://docs.conda.io/projects/miniconda/en/latest/miniconda-install.html)
 
 2. **按照提示进行安装**
 
@@ -78,13 +78,13 @@ unset __conda_setup
 
 3. **修改环境变量**
 
-编辑 bashrc
+- 编辑 bashrc
 
 ```
 vi ~/.bashrc
 ```
 
-添加如下部分，注意替换为实际的python安装路径
+- 添加如下部分，注意替换为实际的python安装路径
 
 ```
 # 在.bashrc文件底部添加  
@@ -96,13 +96,13 @@ alias python='/home/00_software/02_anaconda/install/bin/python'
 export PATH="/home/00_software/02_anaconda/install/bin:$PATH"
 ```
 
-更新 bashrc
+- 更新 bashrc
 
 ```
 source ~/.bashrc
 ```
 
-查看conda版本
+- 查看conda版本
 
 ```
 conda --version
