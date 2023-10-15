@@ -64,6 +64,8 @@ chown nginx:nginx siteTestUrl.txt
 ### 4. php会话设置   
 ***
 
+- **会话session_start()报错**
+
 当设置了登陆脚本后，如果日志文件出现如下类似报错：
 ```
 PHP message: PHP Warning:  session_start(): Failed to read session data: files (path: /var/lib/php/session)
@@ -73,7 +75,7 @@ PHP message: PHP Warning:  session_start(): Failed to read session data: files (
 sudo chown -R nginx:nginx /var/lib/php/session
 ```
 
-**3. 使用会话（session）跟踪用户登录状态**
+- **使用会话（session）跟踪用户登录状态**
 
 ```php
 <?php
