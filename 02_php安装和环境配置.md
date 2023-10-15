@@ -73,3 +73,36 @@ PHP message: PHP Warning:  session_start(): Failed to read session data: files (
 sudo chown -R nginx:nginx /var/lib/php/session
 ```
 
+### 5. php-fpm.conf 和 www.conf 配置文件区别
+***
+
+php-fpm.conf 和 `www.conf` 是 PHP-FPM 的两个不同配置文件，各自负责不同的配置项。
+
+1. php-fpm.conf： 这是 PHP-FPM 的主配置文件，包含一些全局设置，例如：
+
+* 进程管理方式（dynamic、static、ondemand）
+* 全局的进程池配置（默认值，最小和最大进程数等）
+* 日志设置
+* 等等
+
+该文件通常包含 PHP-FPM 的全局配置，但不包括具体的池（pool）配置。
+
+2. `www.conf`：这是一个 PHP-FPM 池（pool）的配置文件。PHP-FPM 支持多个池，每个池可以有自己的配置。每个池一般对应一个网站或一个应用程序，以便进行更灵活的管理。`www.conf` 是一个默认的池配置文件，负责配置默认的 PHP-FPM 池，但你也可以创建其他池的配置文件。
+
+在 `www.conf` 中，你可以配置：
+* 池的名称
+* 监听的地址和端口
+* 进程池的配置（最小和最大进程数、启用或禁用动态进程等）
+* 用户和组权限
+* 以及其他与该池相关的设置
+
+池配置文件允许你为不同的站点或应用程序定义不同的 PHP-FPM 配置。
+
+总的来说，php-fpm.conf 包含全局设置，而 `www.conf` 包含特定池的设置。这种划分允许你更灵活地管理 PHP-FPM 的配置，使其适应不同的需求。
+
+
+# 参考资料
+
+
+
+
