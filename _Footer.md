@@ -7,7 +7,7 @@ https://github.com/Yiwei666/02_javascript_cf-worker
 https://github.com/Yiwei666/06_java   
 https://github.com/Yiwei666/06_Metadynamics      
 https://github.com/Yiwei666/07_nodejs      
-https://github.com/Yiwei666/08_computional-chemistry-learning-materials-   
+https://github.com/Yiwei666/08_computional-chemistry-learning-materials-/wiki    
 https://github.com/Yiwei666/09_golang   
 https://github.com/Yiwei666/10_private_code     
 https://github.com/Yiwei666/11_kaggle_ML/wiki     
