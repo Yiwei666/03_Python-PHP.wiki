@@ -68,7 +68,7 @@ nohup bash sync_script.sh &           # 后台运行bash脚本，此处bash脚�
 
 jobs                                  # 查看当前shell中的后台作业
 
-
+ps aux | grep sync_script.sh          # 查找与特定脚本相关的进程信息，此处脚本为 sync_script.sh
 
 cat /etc/os-release     # 查看Linux发行版和版本信息
 
