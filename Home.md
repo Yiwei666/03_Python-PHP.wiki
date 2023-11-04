@@ -9,7 +9,7 @@
 1. [markdown语法](https://github.com/aweill/note/wiki/3.-markdown%E8%AF%AD%E6%B3%95%E6%80%BB%E7%BB%93)
 1. [DataFrame数据结构](https://github.com/Yiwei666/11_kaggle_ML/wiki/07_DataFrame%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 1. [English-Podcasts](https://github.com/aweill/America/wiki/05_English-Podcasts)
-
+1. [htpasswd身份验证](https://github.com/Yiwei666/12_blog/blob/main/004/004.md)
 
 
 
