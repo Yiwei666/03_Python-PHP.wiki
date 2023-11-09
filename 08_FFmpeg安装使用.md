@@ -82,7 +82,7 @@ ffmpeg -i input.mp4 -c:v copy -c:a copy output.mp4
 
 Bash脚本来将当前目录下的所有FLV格式视频文件转换为MP4格式：
 
-```
+```bash
 #!/bin/bash
 
 for file in *.flv; do
@@ -97,7 +97,7 @@ done
 
 Bash脚本来将当前目录下的所有非标准MP4格式视频文件转换为标准MP4格式：
 
-```
+```bash
 #!/bin/bash
 
 for file in *.mp4; do
