@@ -10,7 +10,7 @@
 1. [DataFrame数据结构](https://github.com/Yiwei666/11_kaggle_ML/wiki/07_DataFrame%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 1. [English-Podcasts](https://github.com/aweill/America/wiki/05_English-Podcasts)
 1. [htpasswd身份验证](https://github.com/Yiwei666/12_blog/blob/main/004/004.md)
-1. [ubuntu系统nginx核php安装](https://github.com/Yiwei666/04_-configure-file/blob/main/README.md)
+1. [ubuntu系统nginx和php安装](https://github.com/Yiwei666/04_-configure-file/blob/main/README.md)
 
 
 
