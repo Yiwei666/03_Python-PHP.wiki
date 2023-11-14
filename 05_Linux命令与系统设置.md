@@ -104,6 +104,10 @@ vi filename.txt                                             # 使用Vi编辑器
 
 nano filename.txt                                           # 使用Nano编辑器
 
+ping -n 10 example.com                                      # windows系统查看访问某个网站的延迟
+
+ping -c 4 example.com                                       # linux系统查看访问某个网站的延迟
+
 
 ```
 
