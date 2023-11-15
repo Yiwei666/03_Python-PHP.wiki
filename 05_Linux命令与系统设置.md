@@ -108,7 +108,9 @@ ping -n 10 example.com                                      # windows系统查�
 
 ping -c 4 example.com                                       # linux系统查看访问某个网站的延迟
 
-
+date +%s                                                    # 查看时间戳
+                  
+ 
 ```
 
 ### 4. 端口和服务查看
