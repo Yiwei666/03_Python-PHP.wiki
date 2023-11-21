@@ -86,6 +86,8 @@ du -sh .                # 这将显示当前目录及其所有子目录的大小
 
 find /path/to/directory -type f | wc -l                     # 计算特定目录中的文件数量
 
+ls -1 | wc -l                                               # 查看当前目录下文件数量
+
 reboot                                                      # 重启linux系统
 
 systemctl list-unit-files --type=service --state=enabled    # 查看所有开机自启动的服务
