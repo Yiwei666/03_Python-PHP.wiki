@@ -113,6 +113,8 @@ conda --version
 
 官网：https://docs.conda.io/projects/miniconda/en/latest/
 
+1. 下载安装
+
 ```
 1. 下载安装包
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
@@ -121,6 +123,23 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 
 3. 后续安装参考anaconda，几乎相同
+```
+
+2. 添加环境变量
+
+```
+# 在.bashrc文件底部添加  
+
+# 为了避免与其他服务器用户产生命令冲突, 使用自己自定义的 alias python 替代python 
+alias python='/home/00_software/miniconda/bin/python'   
+
+#这里写anaconda的安装路径
+export PATH="/home/00_software/miniconda/bin:$PATH"
+```
+
+最后记得
+```
+source ~/.bashrc
 ```
 
 
