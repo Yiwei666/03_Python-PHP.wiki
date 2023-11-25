@@ -1,4 +1,4 @@
-# centos/ubuntu安装anaconda
+# 1. centos/ubuntu安装anaconda
 
 1. **下载anaconda安装包**
 
@@ -107,6 +107,25 @@ source ~/.bashrc
 ```
 conda --version
 ```
+
+
+# 2. Miniconda安装
+
+官网：https://docs.conda.io/projects/miniconda/en/latest/
+
+1. 下载安装包
+
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+```
+
+2. 
+
+
+
+
+
+
 
 
 # 参考资料
