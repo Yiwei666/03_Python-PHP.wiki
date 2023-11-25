@@ -113,19 +113,15 @@ conda --version
 
 官网：https://docs.conda.io/projects/miniconda/en/latest/
 
+```
 1. 下载安装包
-
-```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+
+2. 安装
+bash Miniconda3-latest-Linux-x86_64.sh
+
+3. 后续安装参考anaconda，几乎相同
 ```
-
-2. 
-
-
-
-
-
-
 
 
 # 参考资料
