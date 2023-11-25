@@ -116,13 +116,13 @@ conda --version
 1. 下载安装
 
 ```
-1. 下载安装包
+# 下载安装包
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 
-2. 安装
+# 安装
 bash Miniconda3-latest-Linux-x86_64.sh
 
-3. 后续安装参考anaconda，几乎相同
+# 后续安装参考anaconda，几乎相同
 ```
 
 2. 添加环境变量
