@@ -142,6 +142,11 @@ export PATH="/home/00_software/miniconda/bin:$PATH"
 source ~/.bashrc
 ```
 
+3. 显示当前环境中所有安装的软件包及其版本号
+
+```
+conda list
+```
 
 # 参考资料
 
