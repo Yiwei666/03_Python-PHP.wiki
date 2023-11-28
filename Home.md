@@ -3,8 +3,8 @@
 1. [lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)：硅酸盐经典分子动力学模拟代码示例
 1. [english-wordlists](https://github.com/Yiwei666/english-wordlists)
 1. [english-vocabulary](https://github.com/Yiwei666/english-vocabulary)
-
-
+1. [git_file/expchem3_input_files/](https://github.com/Yiwei666/git_file/tree/main/expchem3_input_files)：Exploring Chemistry with Electronic Structure Methods 配套Gaussian示例
+1. 
 
 
 # 重要文章
