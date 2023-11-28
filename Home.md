@@ -1,6 +1,6 @@
 # 重要文件夹
 
-[lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)
+1. [lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)
 
 
 
