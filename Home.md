@@ -1,6 +1,9 @@
 # 重要文件夹
 
 1. [lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)
+1. [english-wordlists](https://github.com/Yiwei666/english-wordlists)
+1. [english-vocabulary](https://github.com/Yiwei666/english-vocabulary)
+
 
 
 
