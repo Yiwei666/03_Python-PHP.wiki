@@ -1,6 +1,6 @@
 # 重要文件夹
 
-[硅酸盐lammps经典分子动力学模拟in文件](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)
+[lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)
 
 
 
