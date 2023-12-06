@@ -96,6 +96,9 @@ alias python='/home/00_software/02_anaconda/install/bin/python'
 export PATH="/home/00_software/02_anaconda/install/bin:$PATH"
 ```
 
+注意：请确保在别名中加入完整的路径，尤其是别名定义中不能少了斜杠(/)。错误示例`alias python='home/00_software/01_anaconda/install/bin/python'
+`
+
 - 更新 bashrc
 
 ```
