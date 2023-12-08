@@ -1,18 +1,3 @@
-# 重要文件夹
-
-1. [lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)：硅酸盐经典分子动力学模拟代码示例
-1. [english-wordlists](https://github.com/Yiwei666/english-wordlists)
-1. [english-vocabulary](https://github.com/Yiwei666/english-vocabulary)
-1. [git_file/expchem3_input_files/](https://github.com/Yiwei666/git_file/tree/main/expchem3_input_files)：Exploring Chemistry with Electronic Structure Methods 配套Gaussian示例
-1. [cp2k/cp2k](https://github.com/Yiwei666/cp2k)：cp2k源代码和测试案例
-1. [aweill/citable-data](https://github.com/aweill/citable-data/tree/master)：论文cp2k代码
-1. [email-input-file](https://github.com/Yiwei666/email-input-file)：vasp、cp2k等论文代码示例
-
-
-
-
-
-
 
 # 重要文章
 1. [Github项目收集](https://github.com/Yiwei666/03_Python-PHP/wiki/07_Github%E9%A1%B9%E7%9B%AE%E6%94%B6%E9%9B%86)
@@ -27,6 +12,16 @@
 1. [htpasswd身份验证](https://github.com/Yiwei666/12_blog/blob/main/004/004.md)
 1. [ubuntu系统nginx和php安装](https://github.com/Yiwei666/04_-configure-file/blob/main/README.md)
 
+
+# 重要文件夹
+
+1. [lammps/molecular-dynamics-code/](https://github.com/Yiwei666/lammps/tree/main/molecular-dynamics-code)：硅酸盐经典分子动力学模拟代码示例
+1. [english-wordlists](https://github.com/Yiwei666/english-wordlists)
+1. [english-vocabulary](https://github.com/Yiwei666/english-vocabulary)
+1. [git_file/expchem3_input_files/](https://github.com/Yiwei666/git_file/tree/main/expchem3_input_files)：Exploring Chemistry with Electronic Structure Methods 配套Gaussian示例
+1. [cp2k/cp2k](https://github.com/Yiwei666/cp2k)：cp2k源代码和测试案例
+1. [aweill/citable-data](https://github.com/aweill/citable-data/tree/master)：论文cp2k代码
+1. [email-input-file](https://github.com/Yiwei666/email-input-file)：vasp、cp2k等论文代码示例
 
 
 
