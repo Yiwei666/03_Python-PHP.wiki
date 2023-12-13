@@ -251,11 +251,11 @@ systemctl restart ssh
 
 ```sh
 列出文件和目录
-ls -F          # 区分文件和目录
+ls -F              # 区分文件和目录
 ls -a		   # 显示隐藏文件
 ls -F -R 	   # 列出包含子目录的文件
-ls -FR         # 同上
-ls -l          # 显示各文件详细信息
+ls -FR             # 同上
+ls -l              # 显示各文件详细信息
 touch file1 file2 ...  # 创建多个文件
 ls -l my_script        # 过滤器
 ls -l my_scr?pt        # 问号代表任意单个字符
