@@ -250,7 +250,7 @@ systemctl restart ssh
 # 6. Linux shell命令
 
 ```sh
-列出文件和目录
+# 列出文件和目录
 ls -F                  # 区分文件和目录
 ls -a		       # 显示隐藏文件
 ls -F -R 	       # 列出包含子目录的文件
@@ -263,7 +263,7 @@ ls -l my_scr*pt        # 星号代表零个或多个字符
 ls f[a-i]ll            # 字母范围[a-i]
 ls -l f[!a]ll          # 惊叹号将不需要的内容排除在外
 
-处理文件
+# 处理文件
 cp source destination                                   # 复制文件
 cp -i test_one test_two                                 # 复制前询问
 cp -i test_two Documents/                               # 将文件复制到目录中
@@ -292,7 +292,8 @@ tail file		        # 命令会显示文件最后几行的内容（文件的“�
 tail -n 2 file 	                # 可以向tail命令中加入-n参数来修改所显示的行数，如最后2行
 head file		        # head命令，顾名思义，会显示文件开头那些行的内容
 head -n file	                # 头n行
-环境变量
+
+# 环境变量
 env或printenv		        # 要查看全局变量，可以使用env或printenv命令。
 printenv HOME		        # 显示个别环境变量值，如HOME变量
 echo $HOME		        # 也可以使用echo显示变量的值
@@ -310,7 +311,7 @@ sort file2		        # sort命令按照会话指定的默认语言的排序规则
 sort -n file2	                # 告诉sort命令把数字识别成数字而不是字符，并且按值排序。
 sort -M file3	                # 如果用-M参数，sort命令就能识别三字符的月份名，并相应地排序。
 
-搜索数据
+# 搜索数据
 grep three file1	        # 在文件file1中搜索能匹配模式three的文本
 grep t file1	                # 在文件file1中搜索能匹配模式t的文本
 grep -v t file1	                # 如果要进行反向搜索（输出不匹配该模式的行），可加-v参数。
@@ -319,7 +320,7 @@ grep -c t file1	                # 如果只要知道有多少行含有匹配的�
 grep -e t -e f file1	        # 如果要指定多个匹配模式，可用-e参数来指定每个模式。
 grep [tf] file1	                # 正则表达式中的方括号表明grep应该搜索包含t或者f字符的匹配
 
-归档数据
+# 归档数据
 tar -cvf test.tar test/ test2/	# 创建了名为test.tar的归档文件，含有test和test2目录内容
 tar -tf test.tar		# 列出tar文件test.tar的内容（但并不提取文件）
 tar -xvf test.tar		# 通过这一命令从tar文件test.tar中提取内容。
