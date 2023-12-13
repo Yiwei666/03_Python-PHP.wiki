@@ -264,14 +264,14 @@ ls f[a-i]ll            # 字母范围[a-i]
 ls -l f[!a]ll          # 惊叹号将不需要的内容排除在外
 
 处理文件
-cp source destination           # 复制文件
-cp -i test_one test_two         # 复制前询问
-cp -i test_two Documents/       # 将文件复制到目录中
-cp -R Documents/ NewDocuments/  # 复制目录
-ln -s test_file slink_test_file # 创建软链接（符号链接）文件
-ls -i *test_file                # 查看文件或目录的inode编号
-ln test_one hlink_test_one      # 创建硬链接
-ls -li *test_one                # 显示inode编号以及长列表
+cp source destination                                   # 复制文件
+cp -i test_one test_two                                 # 复制前询问
+cp -i test_two Documents/                               # 将文件复制到目录中
+cp -R Documents/ NewDocuments/                          # 复制目录
+ln -s test_file slink_test_file                         # 创建软链接（符号链接）文件
+ls -i *test_file                                        # 查看文件或目录的inode编号
+ln test_one hlink_test_one                              # 创建硬链接
+ls -li *test_one                                        # 显示inode编号以及长列表
 mv fall fzll                                            # 重命名文件
 mv /home/christine/fzll /home/christine/NewDocuments/   # 移动文件
 mv NewDocuments OldDocuments                            # 移动整个目录及其内容
@@ -279,8 +279,8 @@ rm -i fall                                              # 删除文件
 ls -ld New_Dir                                          # 查看目录
 mkdir -p New_Dir/SubDir/UnderDir                        # 批量创建目录和子目录
 rmdir Blank_Dir/                                        # 删除空目录
-rm -ir TestDir                  # 删除目录及文件
-rm -rf TestDir                  # 删除目录树
+rm -ir TestDir                                          # 删除目录及文件
+rm -rf TestDir                                          # 删除目录树
 
 file my_file  	                # 查看文件类型
 cat -n  test1  	                # -n给所有行加上行数
@@ -331,7 +331,7 @@ alias li='ls -li'	        # 可以使用alias命令创建属于自己的别名�
 Setting local user-defi ned variables
 my_variable=Hello	        # assigning the variable to a value using the equal sign
 my_variable="Hello World"	# If you need to assign a string value that contains spaces, you need to use a single or double
-quotation mark to delineate the beginning and the end of the string
+                                # quotation mark to delineate the beginning and the end of the string
 unset my_variable	        # 删除环境变量
 ```
 
