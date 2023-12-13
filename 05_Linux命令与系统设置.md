@@ -251,11 +251,11 @@ systemctl restart ssh
 
 ```sh
 列出文件和目录
-ls -F              # 区分文件和目录
-ls -a		   # 显示隐藏文件
-ls -F -R 	   # 列出包含子目录的文件
-ls -FR             # 同上
-ls -l              # 显示各文件详细信息
+ls -F                  # 区分文件和目录
+ls -a		       # 显示隐藏文件
+ls -F -R 	       # 列出包含子目录的文件
+ls -FR                 # 同上
+ls -l                  # 显示各文件详细信息
 touch file1 file2 ...  # 创建多个文件
 ls -l my_script        # 过滤器
 ls -l my_scr?pt        # 问号代表任意单个字符
@@ -264,75 +264,75 @@ ls f[a-i]ll            # 字母范围[a-i]
 ls -l f[!a]ll          # 惊叹号将不需要的内容排除在外
 
 处理文件
-cp source destination  # 复制文件
-cp -i test_one test_two    # 复制前询问
-cp -i test_two Documents/  # 将文件复制到目录中
+cp source destination           # 复制文件
+cp -i test_one test_two         # 复制前询问
+cp -i test_two Documents/       # 将文件复制到目录中
 cp -R Documents/ NewDocuments/  # 复制目录
 ln -s test_file slink_test_file # 创建软链接（符号链接）文件
 ls -i *test_file                # 查看文件或目录的inode编号
 ln test_one hlink_test_one      # 创建硬链接
 ls -li *test_one                # 显示inode编号以及长列表
-mv fall fzll                    # 重命名文件
+mv fall fzll                                            # 重命名文件
 mv /home/christine/fzll /home/christine/NewDocuments/   # 移动文件
-mv NewDocuments OldDocuments    # 移动整个目录及其内容
-rm -i fall            # 删除文件
-ls -ld New_Dir        # 查看目录
-mkdir -p New_Dir/SubDir/UnderDir  # 批量创建目录和子目录
-rmdir Blank_Dir/      # 删除空目录
-rm -ir TestDir        # 删除目录及文件
-rm -rf TestDir        # 删除目录树
+mv NewDocuments OldDocuments                            # 移动整个目录及其内容
+rm -i fall                                              # 删除文件
+ls -ld New_Dir                                          # 查看目录
+mkdir -p New_Dir/SubDir/UnderDir                        # 批量创建目录和子目录
+rmdir Blank_Dir/                                        # 删除空目录
+rm -ir TestDir                  # 删除目录及文件
+rm -rf TestDir                  # 删除目录树
 
-file my_file  	# 查看文件类型
-cat -n  test1  	# -n给所有行加上行数
-cat -b test1  	# -b给有文本的行加上行号
-cat -T  test1	# 不让制表符出现
-more file 		# 空格或Enter 逐行向前
-less file  		# 是less命令能够识别上下键以及上下翻页键，q退出，pageup 和pagedown可用于翻页
-tail file		# 命令会显示文件最后几行的内容（文件的“尾部”）。默认情况下，它会显示文件的末尾10行
-tail -n 2 file 	# 可以向tail命令中加入-n参数来修改所显示的行数，如最后2行
-head file		# head命令，顾名思义，会显示文件开头那些行的内容
-head -n file	# 头n行
+file my_file  	                # 查看文件类型
+cat -n  test1  	                # -n给所有行加上行数
+cat -b test1  	                # -b给有文本的行加上行号
+cat -T  test1	                # 不让制表符出现
+more file 		        # 空格或Enter 逐行向前
+less file  		        # 是less命令能够识别上下键以及上下翻页键，q退出，pageup 和pagedown可用于翻页
+tail file		        # 命令会显示文件最后几行的内容（文件的“尾部”）。默认情况下，它会显示文件的末尾10行
+tail -n 2 file 	                # 可以向tail命令中加入-n参数来修改所显示的行数，如最后2行
+head file		        # head命令，顾名思义，会显示文件开头那些行的内容
+head -n file	                # 头n行
 环境变量
-env或printenv		# 要查看全局变量，可以使用env或printenv命令。
-printenv HOME		# 显示个别环境变量值，如HOME变量
-echo $HOME		# 也可以使用echo显示变量的值
+env或printenv		        # 要查看全局变量，可以使用env或printenv命令。
+printenv HOME		        # 显示个别环境变量值，如HOME变量
+echo $HOME		        # 也可以使用echo显示变量的值
 ls $HOME			# 显示HOME目录
 
-ps -ef		# 查看系统上运行的所有进程
-top		# 实时显示进程
-kill PID		# 结束一个进程
-killall http*	# 结束了所有以http开头的进程，比如Apache Web服务器的httpd服务
-mount		# 用来挂载媒体的命令
-df		# 在某个设备上还有多少磁盘空间
-df -h		# 会把输出中的磁盘空间按照用户易读的形式显示，通常用M来替代兆字节，用G替代吉字节
-du		# ，du命令会显示当前目录下所有的文件、目录和子目录的磁盘使用情况，它会以磁盘块为单位来表明每个文件或目录占用了多大存储空
-sort file2		# sort命令按照会话指定的默认语言的排序规则对文本文件中的数据行排序
-sort -n file2	# 告诉sort命令把数字识别成数字而不是字符，并且按值排序。
-sort -M file3	# 如果用-M参数，sort命令就能识别三字符的月份名，并相应地排序。
+ps -ef		                # 查看系统上运行的所有进程
+top		                # 实时显示进程
+kill PID		        # 结束一个进程
+killall http*	                # 结束了所有以http开头的进程，比如Apache Web服务器的httpd服务
+mount		                # 用来挂载媒体的命令
+df		                # 在某个设备上还有多少磁盘空间
+df -h		                # 会把输出中的磁盘空间按照用户易读的形式显示，通常用M来替代兆字节，用G替代吉字节
+du		                # ，du命令会显示当前目录下所有的文件、目录和子目录的磁盘使用情况，它会以磁盘块为单位来表明每个文件或目录占用了多大存储空
+sort file2		        # sort命令按照会话指定的默认语言的排序规则对文本文件中的数据行排序
+sort -n file2	                # 告诉sort命令把数字识别成数字而不是字符，并且按值排序。
+sort -M file3	                # 如果用-M参数，sort命令就能识别三字符的月份名，并相应地排序。
 
 搜索数据
-grep three file1	# 在文件file1中搜索能匹配模式three的文本
-grep t file1	# 在文件file1中搜索能匹配模式t的文本
-grep -v t file1	# 如果要进行反向搜索（输出不匹配该模式的行），可加-v参数。
-grep -n t file1	# 如果要显示匹配模式的行所在的行号，可加-n参数。
-grep -c t file1	# 如果只要知道有多少行含有匹配的模式，可用-c参数。
-grep -e t -e f file1	# 如果要指定多个匹配模式，可用-e参数来指定每个模式。
-grep [tf] file1	# 正则表达式中的方括号表明grep应该搜索包含t或者f字符的匹配
+grep three file1	        # 在文件file1中搜索能匹配模式three的文本
+grep t file1	                # 在文件file1中搜索能匹配模式t的文本
+grep -v t file1	                # 如果要进行反向搜索（输出不匹配该模式的行），可加-v参数。
+grep -n t file1	                # 如果要显示匹配模式的行所在的行号，可加-n参数。
+grep -c t file1	                # 如果只要知道有多少行含有匹配的模式，可用-c参数。
+grep -e t -e f file1	        # 如果要指定多个匹配模式，可用-e参数来指定每个模式。
+grep [tf] file1	                # 正则表达式中的方括号表明grep应该搜索包含t或者f字符的匹配
 
 归档数据
 tar -cvf test.tar test/ test2/	# 创建了名为test.tar的归档文件，含有test和test2目录内容
 tar -tf test.tar		# 列出tar文件test.tar的内容（但并不提取文件）
 tar -xvf test.tar		# 通过这一命令从tar文件test.tar中提取内容。
 
-history		# 要查看最近用过的命令列表，可以输入不带选项的history命令。
-alias -p		# 要查看当前可用的别名，使用alias命令以及选项-p。
-alias li='ls -li'	# 可以使用alias命令创建属于自己的别名。
+history		                # 要查看最近用过的命令列表，可以输入不带选项的history命令。
+alias -p		        # 要查看当前可用的别名，使用alias命令以及选项-p。
+alias li='ls -li'	        # 可以使用alias命令创建属于自己的别名。
 
 Setting local user-defi ned variables
-my_variable=Hello	# assigning the variable to a value using the equal sign
+my_variable=Hello	        # assigning the variable to a value using the equal sign
 my_variable="Hello World"	# If you need to assign a string value that contains spaces, you need to use a single or double
 quotation mark to delineate the beginning and the end of the string
-unset my_variable	# 删除环境变量
+unset my_variable	        # 删除环境变量
 ```
 
 
