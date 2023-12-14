@@ -336,6 +336,44 @@ my_variable="Hello World"	# If you need to assign a string value that contains s
 unset my_variable	        # 删除环境变量
 ```
 
+# 7. alias别名
+
+在Linux系统中，你可以编辑用户主目录下的.bashrc文件，添加如下一行：
+
+```py
+alias pingavg='python /home/01_html/ping_timeAverage.py'
+```
+
+然后运行以下命令使修改生效：
+
+```sh
+source ~/.bashrc
+```
+
+这样，你就可以使用 pingavg 来代替原来的长命令了。例如：
+
+```
+pingavg
+```
+
+这样做的好处是你可以轻松地定义自己的命令别名，使得在终端中输入命令更加简便。
+
+你可以使用`alias`命令来查看已经创建过的别名。
+
+```
+alias
+```
+
+
+
+
+
+
+
+
+
+
+
 
 
 
