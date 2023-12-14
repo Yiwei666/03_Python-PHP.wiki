@@ -1,5 +1,5 @@
-### 1. ubuntu系统安装Docker
----
+# 1. ubuntu系统安装Docker
+
 - 安装docker
 
 ```
@@ -23,8 +23,7 @@ systemctl status docker
 
 
 
-### 2. 常用docker命令
----
+# 2. 常用docker命令
 
 ```
 docker ps                              # 列出当前正在运行的 Docker 容器
@@ -45,8 +44,8 @@ docker stop <container_name>           # 命令停止正在运行的容器。
 
 ```
 
-### 3. 删除docker服务流程
----
+# 3. 删除docker服务流程
+
 
 在Ubuntu系统中，您可以使用以下步骤来删除特定的Docker服务（容器）：
 
