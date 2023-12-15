@@ -382,7 +382,7 @@ cat /var/log/syslog | grep CRON
 28 13 * * * /home/00_software/miniconda/bin/python /home/01_html/02_emailEngSent.py >> /home/01_html/cron.log 2>&1         # 每天13:28执行
 ```
 
-- 世界协调时 UTC 
+🔹  世界协调时 UTC 
 
 世界协调时（Coordinated Universal Time，缩写为UTC）是国际时间标准，用于协调世界各地的时间。UTC基于原子钟的测量，其秒的定义是由铯原子的振荡周期决定的。
 
