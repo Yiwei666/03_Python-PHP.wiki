@@ -370,23 +370,35 @@ alias
 
 - 查看系统日志
 
-```
+```bash
 cat /var/log/syslog | grep CRON
 ```
 
 - 输出重定向
 
-```
+```bash
 */2 * * * * /home/00_software/miniconda/bin/python /home/01_html/02_emailEngSent.py >> /home/01_html/cron.log 2>&1         # 每2分钟执行一次
 
 28 13 * * * /home/00_software/miniconda/bin/python /home/01_html/02_emailEngSent.py >> /home/01_html/cron.log 2>&1         # 每天13:28执行
 ```
 
+- 世界协调时 UTC 
 
+世界协调时（Coordinated Universal Time，缩写为UTC）是国际时间标准，用于协调世界各地的时间。UTC基于原子钟的测量，其秒的定义是由铯原子的振荡周期决定的。
 
+UTC的目的是提供一个在全球范围内一致的时间标准，以便协调各种活动，如航空、电信和计算机网络。在UTC中，一天被分为24小时，每小时分为60分钟，每分钟分为60秒。
 
+需要注意的是，UTC并不是一个时区，而是一种时间标准。时区是在UTC的基础上建立的，将时间调整为特定地区的本地时间。例如，中国标准时间（CST）是UTC+8，表示比协调世界时快8小时。
 
+UTC的引入旨在解决世界各地使用不同时间标准的问题，以便更好地协调全球的时间活动。UTC也是全球定位系统（GPS）等许多国际标准中使用的时间标准。
 
+**查看UTC命令**
+
+```
+date -u
+```
+
+**注意：有的云服务器，比如cloudcone是基于UTC执行定时任务，而不是基于当前系统的日期和时间**
 
 
 
