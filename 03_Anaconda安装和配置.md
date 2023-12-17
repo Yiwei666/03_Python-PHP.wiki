@@ -261,6 +261,12 @@ convert("word1.docx")
 
 # 附录
 
+- 列出当前环境中安装的所有包
+
+```
+conda list
+```
+
 ### 1. Anaconda预装的包
 
 ```
