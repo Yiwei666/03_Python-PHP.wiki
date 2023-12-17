@@ -261,7 +261,7 @@ convert("word1.docx")
 
 # 附录
 
-1. **Anaconda预装的包**
+### 1. Anaconda预装的包
 
 ```
 # packages in environment at /home/00_software/01_anaconda/install:
@@ -786,7 +786,7 @@ zstandard                 0.19.0          py311h5eee18b_0
 zstd                      1.5.5                hc292b87_0
 ```
 
-2. Miniconda预装的包
+### 2. Miniconda预装的包
 
 ```
 # packages in environment at /home/00_software/anaconda3:
