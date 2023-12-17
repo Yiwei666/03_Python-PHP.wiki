@@ -59,7 +59,7 @@ You can undo this by running `conda init --reverse $SHELL`? [yes|no]
 
 在bashrc中会自动添加如下初始化部分
 
-```
+```sh
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 __conda_setup="$('/home/00_software/02_anaconda/install/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
@@ -188,8 +188,6 @@ rm -rf ~/opt/anaconda3
 4. (Optional) If you have created any environments outside your `anaconda3` directory, you can manually delete them to increase available disc space on your computer.
 
 5. Close and reopen your terminal to refresh it. You should no longer see `(base)` in your terminal prompt.
-
-
 
 
 
