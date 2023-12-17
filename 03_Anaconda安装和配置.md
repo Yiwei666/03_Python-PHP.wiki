@@ -111,7 +111,7 @@ source ~/.bashrc
 conda --version
 ```
 
-4. **安装目录如下**
+4. **anaconda安装目录如下**
 
 ```
 .
