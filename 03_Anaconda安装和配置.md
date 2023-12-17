@@ -111,8 +111,49 @@ source ~/.bashrc
 conda --version
 ```
 
+# 2. Anaconda 卸载
 
-# 2. Miniconda安装
+由于Anaconda安装后大约有7个G，硬盘占用较大，可卸载安装Miniconda，占用大概为600MB
+
+🔹 官方教程 https://docs.anaconda.com/free/anaconda/install/uninstall/
+
+### ubuntu卸载命令
+
+1. Open your terminal application.
+
+2. (Optional) Remove any conda initialization scripts from all your terminal shell profiles by running the following command:
+
+```sh
+conda activate
+conda init --reverse --all
+```
+
+
+
+
+3. Remove your entire anaconda3 directory with rm -rf. Depending on your installation, this directory will be in your root folder or in your opt folder.
+
+Note
+
+To uninstall Miniconda, replace anaconda3 with miniconda3.
+
+```sh
+# The following are a few examples of how you
+# may need to delete your Anaconda folder
+rm -rf anaconda3
+rm -rf ~/anaconda3
+rm -rf ~/opt/anaconda3
+```
+
+4. (Optional) If you have created any environments outside your anaconda3 directory, you can manually delete them to increase available disc space on your computer.
+
+5. Close and reopen your terminal to refresh it. You should no longer see (base) in your terminal prompt.
+
+
+
+
+
+# 3. Miniconda安装
 
 官网：https://docs.conda.io/projects/miniconda/en/latest/
 
