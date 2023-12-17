@@ -151,7 +151,7 @@ no change     /root/.tcshrc
 ```
 
 
-🔹 第二条命令会删除`bashrc`文件中的如下初始化部分
+- 第二条命令会删除`bashrc`文件中的如下初始化部分
 
 ```sh
 # >>> conda initialize >>>
