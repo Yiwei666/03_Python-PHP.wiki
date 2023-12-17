@@ -42,7 +42,7 @@ Anaconda3 will now be installed into this location:
 [/root/anaconda3] >>>
 ```
 
-- 上面提示选择安装路径，默认在/root/anaconda3 路径下安装。输入Enter使用默认路径。然后等待安装（建议不要在root目录下安装，因为某些脚本无法获取该目录的权限）。更改默认安装目录只需要输入其他新的路径即可。注意提前在记事本中将新路径编辑好，然后粘贴到终端中。
+- 上面提示选择安装路径，默认在`/root/anaconda3` 路径下安装。输入Enter使用默认路径。然后等待安装（建议不要在root目录下安装，因为某些脚本无法获取该目录的权限）。更改默认安装目录只需要输入其他新的路径即可。注意提前在记事本中将新路径编辑好，然后粘贴到终端中。
 
 - 输入yes，初始化conda
 
@@ -117,7 +117,7 @@ conda --version
 
 🔹 官方教程 https://docs.anaconda.com/free/anaconda/install/uninstall/
 
-### ubuntu卸载命令
+### 1. ubuntu卸载命令
 
 1. Open your terminal application.
 
@@ -128,14 +128,31 @@ conda activate
 conda init --reverse --all
 ```
 
+第二条命令会删除`bashrc`文件中的如下初始化部分
+
+```sh
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/home/00_software/anaconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/home/00_software/anaconda3/etc/profile.d/conda.sh" ]; then
+        . "/home/00_software/anaconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="/home/00_software/anaconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
+```
 
 
-
-3. Remove your entire anaconda3 directory with rm -rf. Depending on your installation, this directory will be in your root folder or in your opt folder.
+3. Remove your entire anaconda3 directory with `rm -rf`. Depending on your installation, this directory will be in your root folder or in your opt folder.
 
 Note
 
-To uninstall Miniconda, replace anaconda3 with miniconda3.
+To uninstall Miniconda, replace anaconda3 with `miniconda3`.
 
 ```sh
 # The following are a few examples of how you
@@ -145,9 +162,9 @@ rm -rf ~/anaconda3
 rm -rf ~/opt/anaconda3
 ```
 
-4. (Optional) If you have created any environments outside your anaconda3 directory, you can manually delete them to increase available disc space on your computer.
+4. (Optional) If you have created any environments outside your `anaconda3` directory, you can manually delete them to increase available disc space on your computer.
 
-5. Close and reopen your terminal to refresh it. You should no longer see (base) in your terminal prompt.
+5. Close and reopen your terminal to refresh it. You should no longer see `(base)` in your terminal prompt.
 
 
 
