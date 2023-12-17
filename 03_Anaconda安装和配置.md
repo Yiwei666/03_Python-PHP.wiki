@@ -212,9 +212,7 @@ unset __conda_setup
 
 3. Remove your entire anaconda3 directory with `rm -rf`. Depending on your installation, this directory will be in your root folder or in your opt folder.
 
-Note
-
-To uninstall Miniconda, replace anaconda3 with `miniconda3`.
+- Note: To uninstall Miniconda, replace anaconda3 with `miniconda3`.
 
 ```sh
 # The following are a few examples of how you
