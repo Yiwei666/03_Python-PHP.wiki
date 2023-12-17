@@ -111,6 +111,45 @@ source ~/.bashrc
 conda --version
 ```
 
+4. **安装目录如下**
+
+```
+.
+├── bin
+├── cmake
+├── compiler_compat
+├── condabin
+├── conda-meta
+├── doc
+├── envs
+├── etc
+├── fonts
+├── include
+├── lib
+├── libexec
+├── LICENSE.txt
+├── licensing
+├── man
+├── mkspecs
+├── mysql
+├── mysql-test
+├── phrasebooks
+├── pkgs
+├── plugins
+├── pyodbc.pyi
+├── qml
+├── resources
+├── sbin
+├── share
+├── shell
+├── ssl
+├── translations
+├── var
+├── x86_64-conda_cos7-linux-gnu
+└── x86_64-conda-linux-gnu
+```
+
+
 # 2. Anaconda 卸载
 
 由于Anaconda安装后大约有7个G，硬盘占用较大，可卸载安装Miniconda，占用大概为600MB
