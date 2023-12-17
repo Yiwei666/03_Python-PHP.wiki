@@ -193,7 +193,24 @@ rm -rf ~/opt/anaconda3
 
 # 3. Miniconda安装
 
-官网：https://docs.conda.io/projects/miniconda/en/latest/
+### 1. Anaconda和Miniconda区别
+
+Anaconda和Miniconda都是用于管理和分发Python和其它数据科学包的工具。它们之间的主要区别在于安装和包管理方面的大小和方式。
+
+1. Anaconda:
+
+- 完整发行版： Anaconda提供了完整的数据科学生态系统，包括众多的科学计算、数据分析和机器学习库。这包括但不限于NumPy、Pandas、Matplotlib、Scikit-learn等。
+- 大规模： 安装Anaconda会占用相对较大的磁盘空间，因为它预装了许多库和工具，适用于许多不同的科学计算和数据分析任务。
+
+2. Miniconda:
+
+- 轻量级发行版： Miniconda是一个更小巧的发行版，仅包含conda包管理器和最基本的Python。它没有预装大多数数据科学包，允许用户按需安装所需的包。
+- 自定义： Miniconda的设计理念是让用户更加自由地选择和配置他们的环境，而不是强制预装许多包。用户可以使用conda命令安装需要的包，构建自己的定制化环境。
+
+
+### 2. Miniconda安装教程
+
+🔹 官网：https://docs.conda.io/projects/miniconda/en/latest/
 
 1. 下载安装
 
