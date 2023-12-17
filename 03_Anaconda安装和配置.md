@@ -127,6 +127,29 @@ conda --version
 conda activate
 conda init --reverse --all
 ```
+- 运行上述命令，显示`modified      /root/.bashrc`
+
+```sh
+(base) root@iZ2zedzqu2rkbkjdyr6ofpZ:/home/00_software/anaconda3# conda activate
+(base) root@iZ2zedzqu2rkbkjdyr6ofpZ:/home/00_software/anaconda3# conda init --reverse --all
+no change     /home/00_software/anaconda3/condabin/conda
+no change     /home/00_software/anaconda3/bin/conda
+no change     /home/00_software/anaconda3/bin/conda-env
+no change     /home/00_software/anaconda3/bin/activate
+no change     /home/00_software/anaconda3/bin/deactivate
+no change     /home/00_software/anaconda3/etc/profile.d/conda.sh
+no change     /home/00_software/anaconda3/etc/fish/conf.d/conda.fish
+no change     /home/00_software/anaconda3/shell/condabin/Conda.psm1
+no change     /home/00_software/anaconda3/shell/condabin/conda-hook.ps1
+no change     /home/00_software/anaconda3/lib/python3.11/site-packages/xontrib/conda.xsh
+no change     /home/00_software/anaconda3/etc/profile.d/conda.csh
+modified      /root/.bashrc
+no change     /root/.zshrc
+no change     /root/.config/fish/config.fish
+no change     /root/.xonshrc
+no change     /root/.tcshrc
+```
+
 
 🔹 第二条命令会删除`bashrc`文件中的如下初始化部分
 
