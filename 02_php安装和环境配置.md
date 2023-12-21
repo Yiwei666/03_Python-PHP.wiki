@@ -2,7 +2,7 @@ Welcome to the 03_Python-PHP wiki!
 
 
 ### 1. ubuntu安装PHP
----
+
 
 参考：https://github.com/Yiwei666/04_-configure-file
 
@@ -33,7 +33,7 @@ php -i | grep xml
 ```
 
 ### 2. php读写权限设置   
-***
+
 要将 siteTestUrl.txt 文件的权限设置为 rw-rw-rw-，并将所有者设置为 nginx 用户，可以使用以下命令：
 ```
 chmod 666 siteTestUrl.txt
@@ -44,7 +44,7 @@ chown nginx:nginx siteTestUrl.txt
 
 
 ### 3. 浏览器php调用vps中的python脚本进行读取和写入
-***
+
 在 Linux 文件系统中，对于目录来说，执行权限是必需的。这是因为执行权限控制着对目录的访问能力，而不仅仅是目录中的文件本身。
 
 执行权限（Execute）对目录的作用如下：
@@ -62,7 +62,7 @@ chown nginx:nginx siteTestUrl.txt
 
 
 ### 4. php会话设置   
-***
+
 
 - **会话session_start()报错**
 
@@ -124,7 +124,7 @@ systemctl restart nginx
 
 
 ### 5. php-fpm.conf 和 www.conf 配置文件区别
-***
+
 
 php-fpm.conf 和 `www.conf` 是 PHP-FPM 的两个不同配置文件，各自负责不同的配置项。
 
