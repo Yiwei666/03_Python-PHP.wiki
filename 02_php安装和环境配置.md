@@ -123,12 +123,12 @@ systemctl restart nginx
 
 
 
-### 5. php-fpm.conf 和 www.conf 配置文件区别
+### 5. `php-fpm.conf` 和 `www.conf` 配置文件区别
 
 
-php-fpm.conf 和 `www.conf` 是 PHP-FPM 的两个不同配置文件，各自负责不同的配置项。
+`php-fpm.conf` 和 `www.conf` 是 PHP-FPM 的两个不同配置文件，各自负责不同的配置项。
 
-1. php-fpm.conf： 这是 PHP-FPM 的主配置文件，包含一些全局设置，例如：
+1. `php-fpm.conf`： 这是 PHP-FPM 的主配置文件，包含一些全局设置，例如：
 
 * 进程管理方式（dynamic、static、ondemand）
 * 全局的进程池配置（默认值，最小和最大进程数等）
@@ -148,7 +148,7 @@ php-fpm.conf 和 `www.conf` 是 PHP-FPM 的两个不同配置文件，各自负�
 
 池配置文件允许你为不同的站点或应用程序定义不同的 PHP-FPM 配置。
 
-总的来说，php-fpm.conf 包含全局设置，而 `www.conf` 包含特定池的设置。这种划分允许你更灵活地管理 PHP-FPM 的配置，使其适应不同的需求。
+总的来说，`php-fpm.conf` 包含全局设置，而 `www.conf` 包含特定池的设置。这种划分允许你更灵活地管理 PHP-FPM 的配置，使其适应不同的需求。
 
 
 # 参考资料
