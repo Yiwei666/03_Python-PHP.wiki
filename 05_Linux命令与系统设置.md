@@ -342,6 +342,10 @@ unset my_variable	        # 删除环境变量
 
 如果你想要永久保存别名，以便在下次登录时仍然可用，你需要将别名添加到你的shell配置文件（比如`.bashrc`或`.bash_profile`）中。
 
+```
+vi ~/.bashrc
+```
+
 在Linux系统中，你可以编辑用户主目录下的.bashrc文件，添加如下一行：
 
 ```py
@@ -375,8 +379,6 @@ alias
 ```
 alias cdhtml='cd /home/01_html; ls -l'
 ```
-
-
 
 
 
