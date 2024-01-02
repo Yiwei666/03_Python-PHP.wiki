@@ -32,7 +32,10 @@
 | php  |  | phpstorm | 服务器端脚本语言 |
 | JavaScript | Node.js | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK| IntelliJ IDEA | 跨平台 |
-
+| C/C++ | 解释器 | IDE/平台 | 备注 |
+| R | 解释器 | IDE/平台 | 备注 |
+| Go | 解释器 | IDE/平台 | 备注 |
+| node.js | 解释器 | IDE/平台 | 备注 |
 
 
 
