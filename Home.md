@@ -27,7 +27,7 @@
 # 3. 编程语言解释器和IDE
 
 | 编程语言 | 解释器 | IDE | 备注 |
-|---------|--------|-----|------|
+|:-------:|:------:|:---:|:----:|
 | Python  | CPython| PyCharm | 通用语言 |
 | JavaScript | Node.js | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK| IntelliJ IDEA | 跨平台 |
