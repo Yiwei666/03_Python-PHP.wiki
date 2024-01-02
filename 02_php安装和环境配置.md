@@ -155,11 +155,11 @@ systemctl restart nginx
 
 ### 1. 下载php解释器
 
-1. 下载网址：https://windows.php.net/download
+- 下载网址：https://windows.php.net/download
 
 可直接下载 `VS16 x64 Thread Safe`版本的[zip压缩包](https://windows.php.net/downloads/releases/php-8.3.1-nts-Win32-vs16-x64.zip)
 
-2. 可以在D盘中自定义的英文目录下解压缩
+- 可以在D盘中自定义的英文目录下解压缩
 
 ### 2. 配置环境变量
 
