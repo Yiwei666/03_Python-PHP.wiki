@@ -153,6 +153,8 @@ systemctl restart nginx
 
 # 2. windows下PHP的安装和配置
 
+在windows环境中配置php解释器非常简单，只需要将解释器的压缩包解压并把路径写入到系统的环境变量中即可，然后可在vs code中进行调试和开发
+
 ### 1. 下载php解释器
 
 - 下载网址：https://windows.php.net/download
