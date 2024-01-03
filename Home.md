@@ -24,7 +24,7 @@
 1. [email-input-file](https://github.com/Yiwei666/email-input-file)：vasp、cp2k等论文代码示例
 
 
-# 3. 编程语言解释器和IDE
+# 3. 编程语言编译器、解释器和IDE
 
 | 编程语言 | 解释器/编译器 | IDE/平台 | 备注 |
 |:-------:|:------:|:---:|:----:|
