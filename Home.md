@@ -29,12 +29,12 @@
 | 编程语言 | 解释器/编译器 | IDE/平台 | 备注 |
 |:-------:|:------:|:---:|:----:|
 | Python  | CPython| PyCharm, Anaconda | 通用语言 |
-| php  | Zend Engine | phpstorm, Visual Studio Code | 服务器端脚本语言 |
+| php  | Zend Engine v4.3.1 | phpstorm, Visual Studio Code | 服务器端脚本语言 |
 | JavaScript | Node.js | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK| IntelliJ IDEA | 跨平台 |
 | C/C++ | gcc/g++ (MinGW-W64) | Dev-C++ | 备注 |
 | R | 解释器/编译器 | IDE/平台 | 备注 |
-| Go | 解释器/编译器 | IDE/平台 | 备注 |
+| Go | go1.17.1 | IDE/平台 | 备注 |
 | node.js | 解释器/编译器 | IDE/平台 | 备注 |
 | perl | 解释器/编译器 | IDE/平台 | 备注 |
 | gnuplot | 解释器/编译器 | IDE/平台 | 备注 |
