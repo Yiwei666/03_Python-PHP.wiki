@@ -33,13 +33,12 @@
 | JavaScript | Node.js (v14.16.1) | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK, Oracle JDK| IntelliJ IDEA | 跨平台 |
 | C/C++ | gcc/g++ 8.1.0 (MinGW-W64) | Dev-C++ | 备注 |
-| R | 解释器/编译器 | IDE/平台 | 备注 |
 | Go | go1.17.1 | IDE/平台 | 备注 |
 | node.js | 解释器/编译器 | IDE/平台 | 备注 |
 | perl | 解释器/编译器 | IDE/平台 | 备注 |
 | gnuplot | 解释器/编译器 | IDE/平台 | 备注 |
-
-
+| R | 解释器/编译器 | IDE/平台 | 备注 |
+| C# | 解释器/编译器 | IDE/平台 | 备注 |
 
 
 
