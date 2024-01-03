@@ -26,18 +26,18 @@
 
 # 3. 编程语言解释器和IDE
 
-| 编程语言 | 解释器 | IDE/平台 | 备注 |
+| 编程语言 | 解释器/编译器 | IDE/平台 | 备注 |
 |:-------:|:------:|:---:|:----:|
 | Python  | CPython| PyCharm, Anaconda | 通用语言 |
 | php  |  | phpstorm, vs code | 服务器端脚本语言 |
 | JavaScript | Node.js | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK| IntelliJ IDEA | 跨平台 |
-| C/C++ | 解释器 | IDE/平台 | 备注 |
-| R | 解释器 | IDE/平台 | 备注 |
-| Go | 解释器 | IDE/平台 | 备注 |
-| node.js | 解释器 | IDE/平台 | 备注 |
-| perl | 解释器 | IDE/平台 | 备注 |
-| gnuplot | 解释器 | IDE/平台 | 备注 |
+| C/C++ | 解释器/编译器 | IDE/平台 | 备注 |
+| R | 解释器/编译器 | IDE/平台 | 备注 |
+| Go | 解释器/编译器 | IDE/平台 | 备注 |
+| node.js | 解释器/编译器 | IDE/平台 | 备注 |
+| perl | 解释器/编译器 | IDE/平台 | 备注 |
+| gnuplot | 解释器/编译器 | IDE/平台 | 备注 |
 
 
 
