@@ -29,7 +29,7 @@
 | 编程语言 | 解释器/编译器 | IDE/平台 | 备注 |
 |:-------:|:------:|:---:|:----:|
 | Python  | CPython| PyCharm, Anaconda | 通用语言 |
-| php  | Zend Engine | phpstorm, vs code | 服务器端脚本语言 |
+| php  | Zend Engine | phpstorm, Visual Studio Code | 服务器端脚本语言 |
 | JavaScript | Node.js | Visual Studio Code | 前端开发 |
 | Java    | OpenJDK| IntelliJ IDEA | 跨平台 |
 | C/C++ | gcc/g++ (MinGW-W64) | Dev-C++ | 备注 |
