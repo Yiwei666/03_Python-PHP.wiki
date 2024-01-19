@@ -34,7 +34,7 @@
 | Java    | OpenJDK, Oracle JDK| IntelliJ IDEA | 跨平台 |
 | C/C++ | gcc/g++ 8.1.0 (MinGW-W64) | Dev-C++ | 备注 |
 | Go | go1.17.1 | IDE/平台 | 备注 |
-| Unix shell | bash/git bash | IDE/平台 | 备注 |
+| Unix shell | bash, git bash | IDE/平台 | 备注 |
 | Rust | 解释器/编译器 | IDE/平台 | 备注 |
 | Ruby | 解释器/编译器 | IDE/平台 | 备注 |
 | Matlab | 解释器/编译器 | IDE/平台 | 备注 |
