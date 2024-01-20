@@ -64,6 +64,8 @@ curl -o  output.html  http://www.example.com
 
 tree -L 2                             # 显示不同层级深度的目录，2代表，显示一级和二级目录
 
+tree -d                               # 只显示目录，不显示文件
+
 nohup bash sync_script.sh &           # 后台运行bash脚本，此处bash脚本名为sync_script.sh
 
 jobs                                  # 查看当前shell中的后台作业
