@@ -75,6 +75,7 @@ tree | less
 
 ```
 Ctrl+Shift+Esc 打开“任务管理器”
+Ctrl + Alt + Delete  终结电脑异常状态
 Ctrl+Shift+N 新建文件夹
 Ctrl+Esc 显示开始菜单
 Ctrl + F  在当前文档或web页面进行查找
