@@ -117,7 +117,7 @@ date +%s                                                    # 查看时间戳
  
 ```
 
-- 使用ps命令找到特定脚本的进程ID（PID），然后使用kill命令终止该进程。例如：
+1. 使用ps命令找到特定脚本的进程ID（PID），然后使用kill命令终止该进程。例如：
 
 ```
 ps aux | grep script_name.sh
@@ -129,6 +129,27 @@ kill PID
 ```
 
 其中，PID 是进程ID。
+
+
+
+2. 暂停进程
+
+```sh
+kill -STOP pid
+```
+
+执行完后之后，下面的T代表暂停
+
+```
+root     2577942  0.0  0.3   7368  3092 pts/3    T    20:35   0:00 bash /home/01_html/55_HubermanLab/download_mp3.sh
+```
+
+
+3. 继续执行脚本
+
+```sh
+kill -CONT pid
+```
 
 
 # 4. 端口和服务查看
