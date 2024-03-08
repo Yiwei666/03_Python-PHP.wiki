@@ -62,6 +62,10 @@ curl -o  output.html  http://www.example.com
 
 ```shell
 
+nproc                                 # 显示核心数
+
+lscpu                                 # 显示CPU相关信息
+
 tree -L 2                             # 显示不同层级深度的目录，2代表，显示一级和二级目录
 
 tree -d                               # 只显示目录，不显示文件
