@@ -60,7 +60,9 @@ curl -o  output.html  http://www.example.com
 # 3. Linux常用命令
 
 
-```shell
+```shell 
+
+wc -l 1.txt                           # 查看1.txt文件行数
 
 nproc                                 # 显示核心数
 
