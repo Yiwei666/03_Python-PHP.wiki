@@ -48,6 +48,8 @@ ssh -D 1080 root@your_server_ip
 
 登录到VPS （以 root 用户身份，通过 SSH 协议连接到指定 IP 地址的主机上，并使用默认的 SSH 端口（22））
 
+在cmd窗口或者任意云服务器上执行如下命令
+
 ```
 ssh root@ip -p 22
 ```
