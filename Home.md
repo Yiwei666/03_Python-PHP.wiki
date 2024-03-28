@@ -12,7 +12,7 @@
 1. [htpasswd身份验证](https://github.com/Yiwei666/12_blog/blob/main/004/004.md)
 1. [ubuntu系统nginx和php安装](https://github.com/Yiwei666/04_-configure-file/blob/main/README.md)
 1. [云服务器迁移流程](https://github.com/Yiwei666/10_private_code/tree/main/03_crontab)
-1. [Journal of molecular liquids 参考文献格式](https://github.com/Yiwei666/08_computional-chemistry-learning-materials-/wiki/10_reference)
+1. [分子液体参考文献格式](https://github.com/Yiwei666/08_computional-chemistry-learning-materials-/wiki/10_reference)
 
 
 # 2. 重要文件夹
