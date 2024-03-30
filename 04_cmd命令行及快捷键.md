@@ -177,7 +177,8 @@ Alt+F9（显示/隐藏参考线）
 
 ### 1. word
 
-在Microsoft Word中，清除选中段落或文字的格式（即恢复到默认格式）的快捷键通常是 Ctrl + Spacebar（清除字符格式）和 Ctrl + Q（清除段落格式）。
+1. 在Microsoft Word中，清除选中段落或文字的格式（即恢复到默认格式）的快捷键通常是 Ctrl + Spacebar（清除字符格式）和 Ctrl + Q（清除段落格式）。
+
 
 ### 2. Excel
 
