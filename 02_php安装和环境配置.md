@@ -672,6 +672,6 @@ service php7.4-fpm restart
 
 # 参考资料
 
-
+1. https://github.com/Yiwei666/04_-configure-file/blob/main/README.md
 
 
