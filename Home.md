@@ -23,7 +23,7 @@
 1. [english-vocabulary](https://github.com/Yiwei666/english-vocabulary)
 1. [git_file/expchem3_input_files/](https://github.com/Yiwei666/git_file/tree/main/expchem3_input_files)：Exploring Chemistry with Electronic Structure Methods 配套Gaussian示例
 1. [cp2k/cp2k](https://github.com/Yiwei666/cp2k)：cp2k源代码和测试案例
-1. [cp2k/data/BASIS_MOLOPT](https://github.com/Yiwei666/cp2k/blob/master/data/BASIS_MOLOPT)
+1. [cp2k/data/BASIS_MOLOPT](https://github.com/Yiwei666/cp2k/blob/master/data/BASIS_MOLOPT)：cp2k常用基组文件
 1. [aweill/citable-data](https://github.com/aweill/citable-data/tree/master)：论文cp2k代码
 1. [email-input-file](https://github.com/Yiwei666/email-input-file)：vasp、cp2k等论文代码示例
 
