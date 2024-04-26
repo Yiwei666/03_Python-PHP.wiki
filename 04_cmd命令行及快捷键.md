@@ -189,6 +189,14 @@ Alt+F9（显示/隐藏参考线）
 1. 在PowerPoint（PPT）中输入下标的通用快捷键是使用“Ctrl”+“=”（即按住Ctrl键的同时按下等号键）。
 
 
+# 4. windows常见设置
+
+### 1. 禁用以太网
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240426-164344.png" alt="Image Description" width="700">
+</p>
+
 
 
 
