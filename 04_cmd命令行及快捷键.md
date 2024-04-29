@@ -187,7 +187,7 @@ Alt+F9（显示/隐藏参考线）
 ### 3. ppt
 
 1. 在PowerPoint（PPT）中输入下标的通用快捷键是使用“Ctrl”+“=”（即按住Ctrl键的同时按下等号键）。
-
+2. 图形组合使用 `ctrl + G`，取消图形组合`ctrl + shift + G`
 
 # 4. windows常见设置
 
