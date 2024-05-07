@@ -61,6 +61,7 @@ curl -o  output.html  http://www.example.com
 
 
 ```shell 
+> filename.txt                        # 清空txt文本内容
 
 wc -l 1.txt                           # 查看1.txt文件行数
 
