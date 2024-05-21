@@ -14,7 +14,9 @@
 1. [ubuntu系统nginx和php安装](https://github.com/Yiwei666/04_-configure-file/blob/main/README.md)
 1. [云服务器迁移流程](https://github.com/Yiwei666/10_private_code/tree/main/03_crontab)
 1. [分子液体参考文献格式](https://github.com/Yiwei666/08_computional-chemistry-learning-materials-/wiki/10_reference)
-
+1. [机器学习](https://github.com/Yiwei666/11_kaggle_ML/tree/main/04_function_fitting)
+1. [统计物理](https://github.com/Yiwei666/01_python_script/tree/main/02_GPT/01_StatPhys)
+1. [增强采样](https://github.com/Yiwei666/06_Metadynamics/tree/main/07_MD)
 
 # 2. 重要文件夹
 
