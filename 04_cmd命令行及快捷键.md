@@ -173,6 +173,7 @@ Alt+F9（显示/隐藏参考线）
 
 ```
 
+
 # 3. office快捷键
 
 ### 1. word
@@ -189,6 +190,9 @@ Alt+F9（显示/隐藏参考线）
 1. 在PowerPoint（PPT）中输入下标的通用快捷键是使用“Ctrl”+“=”（即按住Ctrl键的同时按下等号键）。
 2. 图形组合使用 `ctrl + G`，取消图形组合`ctrl + shift + G`
 
+
+
+
 # 4. windows常见设置
 
 ### 1. 禁用以太网
@@ -196,6 +200,21 @@ Alt+F9（显示/隐藏参考线）
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240426-164344.png" alt="Image Description" width="1000">
 </p>
+
+
+# 5. 浏览器
+
+### 1. chrome
+
+1. 使用快捷键尝试恢复：
+
+如果你刚刚不小心关闭了多个窗口，你可以连续使用快捷键`Ctrl+Shift+T`（`Windows/Linux`）或`Cmd+Shift+T`（Mac）来尝试重新打开关闭的窗口。每按一次这个快捷键，Chrome会尝试恢复最近关闭的一个窗口或标签页。如果你连续操作，可能可以恢复到倒数第二次关闭的窗口。
+
+
+
+
+
+
 
 
 
