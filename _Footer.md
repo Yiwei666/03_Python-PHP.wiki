@@ -13,6 +13,7 @@ https://github.com/Yiwei666/10_private_code
 https://github.com/Yiwei666/11_kaggle_ML/wiki     
 https://github.com/Yiwei666/12_blog     
 https://github.com/Yiwei666/13_vasp                
+https://github.com/Yiwei666/14_Gaussian_ORCA/wiki                
 https://github.com/aweill?tab=repositories             
 https://github.com/aweill/00_logo    
 https://github.com/aweill/01_smallTools    
