@@ -176,16 +176,19 @@ Alt+F9（显示/隐藏参考线）
 
 # 3. office快捷键
 
-### 1. word
+## 1. word
 
 1. 在Microsoft Word中，清除选中段落或文字的格式（即恢复到默认格式）的快捷键通常是 Ctrl + Spacebar（清除字符格式）和 Ctrl + Q（清除段落格式）。
 
 
-### 2. Excel
 
 
 
-### 3. ppt
+## 2. Excel
+
+
+
+## 3. ppt
 
 1. 在PowerPoint（PPT）中输入下标的通用快捷键是使用“Ctrl”+“=”（即按住Ctrl键的同时按下等号键）。
 2. 图形组合使用 `ctrl + G`，取消图形组合`ctrl + shift + G`
