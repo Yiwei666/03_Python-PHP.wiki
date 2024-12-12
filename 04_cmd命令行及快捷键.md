@@ -217,12 +217,42 @@ Alt+F9（显示/隐藏参考线）
 
 ## 2. Excel
 
+### 1. 排序
+
+1. 表格中的第一行参与排序，即不勾选数据包含标题
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241029-091144.png" alt="Image Description" width="900">
+</p>
 
 
 ## 3. ppt
 
 1. 在PowerPoint（PPT）中输入下标的通用快捷键是使用“Ctrl”+“=”（即按住Ctrl键的同时按下等号键）。
 2. 图形组合使用 `ctrl + G`，取消图形组合`ctrl + shift + G`
+
+### 1. 图片不压缩
+
+1. 粘贴到ppt的图片不压缩
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241029-103554.png" alt="Image Description" width="700">
+</p>
+
+2. 设置灰色背景
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241029-103529.png" alt="Image Description" width="700">
+</p> 
+
+### 2. 添加快速访问工具栏：
+
+- 右键点击`“水平居中”`选项，选择`“添加到快速访问工具栏”`。
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241031-153408.png" alt="Image Description" width="900">
+</p>
+
 
 
 
