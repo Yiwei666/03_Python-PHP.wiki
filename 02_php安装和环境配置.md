@@ -15,6 +15,7 @@ apt install php-fpm php-mysqlnd php-gd php-mbstring
  
 systemctl enable php7.4-fpm
 
+systemctl status php8.3-fpm
 ```
 
 - 查看已安装的 PHP 扩展列表：
